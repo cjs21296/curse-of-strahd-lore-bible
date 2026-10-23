@@ -1,39 +1,46 @@
 # Campaign Timeline
 
-Rough order only. This is a continuity aid, not a transcript-audited chronology. No session numbers or timestamps are invented.
+**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Do not invent dates or assign individual events to a recording unless supported by that recording. The only recording URL currently indexed in this repository is the latest bandit-outpost session, so the earlier-session chronology remains broad until the other recordings are indexed.
 
-## Earlier exploration
-- The party explored Death House; Jarbes acquired a pitch-black femur believed to be Khazan's lost leg bone.
-- The party explored Khazan's Tower. Esmerelda found a pristine blank spellbook with gold glyphs. The tower's antimagic field is relevant to the bone/book concept.
-- The party encountered Strahd personally. He rode a supernatural shadow horse; the Naga sensed burning from the horse and an icy chill from Strahd. One PC struck him several times. Strahd cast 5th-level Sleep, dropping two PCs, warned them to become better prepared, then departed in smoke.
-- A campfire and s'mores followed; two PCs ate and gained 5 temporary HP through a homebrew nostalgia effect.
-- Esmerelda separated from the party to search for her missing master and investigate vampires in the mountains.
+## Campaign start and early Barovia
+- This was the DM's first-ever session. The campaign began with **Death House**, with small gag modifications such as ghosts or memories appearing whenever characters sat in chairs.
+- The party visited important areas of the Village of Barovia.
+- They then traveled through the woods directly to Vallaki.
 
-## Vallaki arc
+## Vallaki, first visit and aftermath
 - The party completed the St. Andral's bones quest.
-- They killed the coffin maker and burned his shop. Vampire spawn may have escaped; their final fate is unconfirmed.
-- Guards arrested the party for arson; the party escaped.
-- The Baron used forced cheerfulness, festivals, and the phrase "All will be well!" Festival liquor shared that name. The party destroyed the festival grounds and the guillotine intended for them.
+- They killed the coffin maker and burned his shop; the ultimate fate of any vampire spawn that may have escaped is unconfirmed.
+- Guards arrested the party for arson; they escaped at night.
+- The Baron used forced cheerfulness, festivals, and the phrase "All will be well!" The festival liquor shared that name. The party destroyed the festival grounds and the guillotine intended for them.
 - The party infiltrated Wachterhaus through Fiona's sons, manipulated/drank with them, and arranged surprise marriages involving two party women.
 - Fiona refused to reveal family secrets. The party accused her of crimes against Lathander, sentenced her to death, and killed her and household servants/imp.
 - The Baron arrived; the party lied about legal ties, were arrested, and later escaped.
-- In jail, Izek recognized Ireena. DM-only truth: Izek is Ireena's brother, and his notion of protecting her is dangerously controlling.
-- Vallaki's appearance of peace broke down. The Baron withdrew from public life, guards largely abandoned posts, and hunger/civic uncertainty increased.
-- The party visited Father Lucien, brought aid, found unfiled marriage certificates, and considered transferring Wachter assets to support the church/community.
-- The party met Miranda Rites, whose husband was killed by bandits exploiting Vallaki's collapse. They chose to hunt the bandits.
+- The party obtained the original unfiled marriage certificates from Father Lucien. He had not filed them before the murder/arson events.
+- The party met Miranda Rites, whose husband had been killed by bandits exploiting Vallaki's collapse, and chose to hunt them.
+- Wachterhaus assets were described as seized and moved to a guarded warehouse; the house itself is believed to contain mostly furniture. The Baron is now emotionally despondent and civic enforcement is breaking down.
 
-## Latest completed session in available context: bandit outpost
-- Four of six infomercial-themed bandit leaders are dead: George Foreman, Slap Chop, Billy Mays, and Magic Bullet.
-- Billy took 54 damage in one round and died; his death quote was a variation of "Wait, there's no refunds."
-- Magic Bullet attempted to flee. The Monk grappled him with a natural 20, suplexed him for 20 damage, earning the title "Undertaker." Magic Bullet was then killed by a hand crossbow bolt.
-- Mr. Clean had escaped earlier.
-- Set It and Forget It escaped through a sequence involving Slow, Counterspell, and Misty Step, then fled into the woods.
-- Set left arrow traps; one restrained/damaged a PC. A jack-in-the-box marked "DO NOT OPEN," with a spring-loaded bell and "Set and Forget" note, was harmless.
-- The party recovered supplies estimated at 96 gp and a ledger documenting crimes/victims.
-- The party long-rested at the abandoned outpost; bats were heard but no encounter occurred.
-- All party members advanced to level 5.
+## Krezk and the mountain routes
+- The party traveled to Krezk and visited the Abbey/monastery, encountering the Abbot and his fleshcrafted/cursed family, the Belviews. They left Ireena with the Abbot.
+- As a favor for allowing Ireena to stay, the Abbot resurrected the burgomaster's son. This is the only resurrection mentioned in the DM's current recollection; no player character has died or been resurrected.
+- The party met Strahd directly for the first time outside Krezk. Hiro attacked on sight; Strahd allowed him to strike several times, then snapped his fingers and cast one Sleep spell that put Hiro and Noctyra to sleep. He said the party was interesting enough to relieve his boredom and that he would watch and wait for their challenge. His parting warning was approximately: "I hope you'll be far more prepared next time we meet than you are now."
+- The party visited Khazan's Tower, left, and later returned to it. Jarbes has the pitch-black femur and special spellbook; Esmerelda found the blank book with gold glyphs.
+- The party traveled far north of the large lake, found the werewolf camp, then traveled south and curved back toward Vallaki.
+- Esmerelda left to look for her teacher Rictavio in the northern mountain ranges, likely while hunting a less powerful vampire clan. This is her probable current direction, not a precisely confirmed location.
 
-## Next planned events — not yet played
-- Return to Miranda, pay 10 gp for her grain, and return it.
-- Bring remaining supplies to Vallaki's church/community.
-- Spend a day in Vallaki while Yoruba completes his ritual.
+## Latest recorded session — bandit outpost
+- The latest indexed recording is "Loot haul and camp setup," dated 2026-10-16 according to available context. See [the session record](sessions/session-latest-bandit-outpost.md).
+- Four of six infomercial-themed bandit leaders are dead: George Foreman, Slap Chop, Billy Mays, and Magic Bullet. Mr. Clean and Set It and Forget It escaped.
+- The party recovered supplies and a ledger, then completed a long rest at the abandoned bandit outpost.
+- All five PCs reached level 5.
+- Current party location: bandit sorting area/outpost, resting for the morning.
+
+## Current intended route — PLANNING, NOT YET PLAYED
+1. Visit Miranda, pay her 10 gp, and return her grain.
+2. Bring the remaining recovered supplies to Vallaki for charity/community relief.
+3. Continue toward Yester Hill to seek the lycanthropy cure materials.
+4. Yoruba's acorn ritual has one day remaining at the current known point.
+
+## Important boundaries
+- The Tome of Strahd has been acquired but has not been read or studied as far as the DM knows.
+- The party knows Rictavio is a false name, but does not know he is Rudolph van Richten.
+- The party has not yet actively visited other major locations beyond the route summarized above.
