@@ -1,44 +1,45 @@
 # Session Source Index
 
-Keep links to original recordings even when summaries change. Only add timestamps after checking the recording.
+Keep links to original Granola recordings even when summaries change. The date and time below come from Granola's recording metadata. Do not invent in-session timestamps; verify those against the transcript.
 
-## Known source
-### "Loot haul and camp setup" — Granola
-- URL: https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc
-- Date in available context: 2026-10-16.
-- Status: source URL known; detailed timestamps not yet verified here.
-- Session record: [Latest bandit outpost session](../sessions/session-latest-bandit-outpost.md)
+## Session recordings
 
-### Moments needing timestamps
-- Billy Mays's death and death quote.
-- Magic Bullet's attempted escape, natural-20 grapple, suplex, and death.
-- Set It and Forget It escaping via Slow, Counterspell, and Misty Step.
-- Trap that restrained/damaged a PC.
-- Jack-in-the-box prank and "Set and Forget" note.
-- Loot sorting and 96 gp estimate.
-- Ledger discovery.
-- Party's plan to pay Miranda 10 gp and donate remaining supplies.
-- Long rest, bats, and level-up to 5.
+### 1. Loot haul and camp setup
+- **Recording date:** 2026-10-16, 6:33 PM CDT
+- **URL:** https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc
+- **Session record:** [Latest bandit outpost session](../sessions/session-latest-bandit-outpost.md)
+- **Main topics:** Infomercial bandit combat; Billy Mays; pursuit of Set It and Forget It and Magic Bullet; trap gauntlet; camp loot; magic items; shield bash ruling; long rest; level 5; next-session plans.
+- **Status:** Recording identified. Detailed in-session timestamps remain unverified.
 
-## Verification queue
-Add Granola URLs for earlier sessions, especially:
+### 2. Game night character recap
+- **Recording date:** 2026-10-02, 6:03 PM CDT
+- **URL:** https://notes.granola.ai/d/57cf66b4-fba7-459d-a177-7dc47544ca25
+- **Main topics:** Campaign recap for Tanya; wolf senses activated; tracking a disappearing woman; following the scent; ambush setup and initiative; combat rounds; George Foreman's defeat; scheduling and next steps.
+- **Status:** Recording identified. A dedicated session record and detailed event timestamps have not yet been added.
+
+### 3. Campaign recap and next steps
+- **Recording date:** 2026-09-24, 6:33 PM CDT
+- **URL:** https://notes.granola.ai/d/58ea9839-75db-4641-be96-5d6847794c6c
+- **Main topics:** Vallaki's state; church visit involving Noctyra and Nix; negotiation with Father Lucien; Yoruba and the camp; Miranda Rites; the infomercial bandit group; Yoruba's deal and decision to stay behind; next steps.
+- **Status:** Recording identified. A dedicated session record and detailed event timestamps have not yet been added.
+
+## Event timestamp verification queue
+Add verified in-recording timestamps to the appropriate session record for:
 - St. Andral's bones quest and coffin-maker shop fire.
 - Festival destruction, Fiona/Wachterhaus confrontation, arrest and escape.
 - First Strahd encounter.
 - Khazan's Tower, Jarbes's femur, and spellbook.
 - Father Oppen Heimer scene and cure requirements.
-- Yoruba's arrival, Strahd-Eye fish, food ritual, and current ritual.
+- Yoruba's arrival, Strahd-Eye fish, food-growing effect, and acorn ritual.
 - Jim's first appearance and Crow's established behavior.
-- Hollow Soul curse and Radiant Pyre/corruption mechanics.
+- Hollow Vessel curse and Radiant Pyre/corruption mechanics.
+- Billy Mays's death and death quote; Magic Bullet's attempted escape and death; Set It and Forget It's escape; traps; jack-in-the-box; ledger; supply plans; long rest and level-up.
 
-Add verified timestamps for consequential dialogue and decisions. Do not assume all events appear in the latest Granola link.
+Do not assume every event appears in a particular recording until checked. If an event cannot be confidently placed in a recording, ask the DM.
 
 ## Citation convention
-Within session records, use: Source: [Granola transcript](URL) — timestamp HH:MM:SS (verified).
-If unchecked, write "timestamp pending verification" rather than guessing.
+Within session records, use: Source: [Granola recording](URL) — timestamp HH:MM:SS (verified).
+If an in-session timestamp has not been checked, write "timestamp pending verification" rather than guessing.
 
-## DM chronology clarification (2026-10-23)
-- Every session since recording began has a recording; there were no unrecorded sessions during that period.
-- Use each Granola recording's attached timestamp as its date.
-- If an event cannot be confidently placed in a recording, ask the DM rather than guessing.
-- The other two recording titles and URLs still need to be added to this index.
+## Access note
+The connected Granola search returned these three recordings within its available history window. The current connection indicated a 30-day history limit, so this list should be treated as the three recordings returned by the current search, matching the DM's statement that there are three recordings, rather than proof that no older notes exist outside the accessible window.
