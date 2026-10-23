@@ -9,7 +9,7 @@ Keep links to original Granola recordings even when summaries change. The date a
 - **URL:** https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc
 - **Session record:** [Dated session record](../sessions/session-2026-10-16-loot-haul-and-camp-setup.md)
 - **Main topics:** Infomercial bandit combat; Billy Mays; pursuit of Set It and Forget It and Magic Bullet; trap gauntlet; camp loot; magic items; shield bash ruling; long rest; level 5; next-session plans.
-- **Status:** Recording identified. Detailed in-session timestamps remain unverified.
+- **Status:** Summary archived; detailed in-session timestamps remain unverified.
 
 ### 2. Game night character recap
 - **Recording date:** 2026-10-02, 6:03 PM CDT
