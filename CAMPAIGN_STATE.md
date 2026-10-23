@@ -29,7 +29,7 @@
 ## Major unresolved arcs
 - **Sunsword:** Tarokka assigned it to the Illusionist. The party believes Rictavio's carnival wagon contains it, searched the wagon, and told Rictavio their suspicion. They did not acquire it. Rictavio distrusts them.
 - **Strahd:** He has personally encountered the party. He rode a supernatural shadow horse, used Sleep to incapacitate two PCs, and left after warning them to become better prepared.
-- **Lycanthropy cure:** Hiro, Naga, and Noctyra have lycanthropy. The cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer directed the party toward Yester Hill; Yoruba believes druidic archives there may hold a purification ritual. A 28-day deadline mentioned in the September 24 summary remains unverified.
+- **Lycanthropy cure — ACTIVE DEADLINE:** Hiro, Naga, and Noctyra have lycanthropy. The cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer confirmed they must complete the cure before the first turn, or the transformation becomes permanent. **Current count: Day 4 of 28 as of 2026-10-23.** Yester Hill is the intended destination for cure materials; Yoruba believes druidic archives there may hold a purification ritual. See [lycanthropy cure](items-and-mechanics/lycanthropy-cure.md).
 - **Father Oppen Heimer:** Hiro has not decided whether Heimer deserves to die and said he needs to pray on it. Naga stopped Hiro from harming him.
 - **Yoruba:** The party made a deal involving fruit of the tree. One day remained before his ritual was complete.
 - **Khazan's spellbook and bone:** Jarbes has a black femur from Death House, believed connected to Khazan, and a special blank spellbook is in play. See mechanics page; verify current unlock state.
@@ -45,14 +45,14 @@
 
 ## Evidence gaps
 - Three Granola recordings are indexed, but summaries have not been audited against full transcripts and individual event timestamps remain unverified.
-- The September 24 summary leaves the marriage-certificate message status and possible 28-day cure deadline unclear. The October 16 summary and later retelling disagree about who took 54 damage in one turn.
+- The September 24 summary and October 2 note differ on the marriage-certificate message status. The cure deadline is now confirmed by the DM: Day 4 of 28 as of 2026-10-23. The October 16 summary and later retelling disagree about who took 54 damage in one turn.
 - See [Continuity gaps](CONTINUITY_GAPS.md) for the active verification list.
 - Exact timestamps for Billy's death, Magic Bullet's death, Set's escape, the loot ledger, and the jack-in-the-box are not verified here.
 - The full historical session sequence and every unused hook have not yet been exhaustively reconstructed.
 
 ## DM clarification addendum (2026-10-23)
 - Current party position: bandit sorting area, resting for the morning. Miranda is next, then Vallaki; Yester Hill is the intended destination for cure materials.
-- Lycanthropy cure has three requirements: an Alpha's blood essence given freely; a purified heart of a great tree; and a solemn prayer from a true priest. The party decides how to combine them.
+- Lycanthropy cure has three requirements: an Alpha's blood essence given freely; a purified heart of a great tree; and a solemn prayer from a true priest. The party decides how to combine them. Father Oppen Heimer confirmed the active 28-day countdown: cure must be completed before the first turn or the transformation becomes permanent. The count is Day 4 of 28 as of 2026-10-23.
 - Yoruba has one acorn ritual, not two. One day remained. His goal is a retirement orchard from seeds of the purified tree; no dark twist is established.
 - The Tome of Strahd has been acquired but not read/studied as far as the DM knows. The party knows Rictavio is a false name, but does not know he is Rudolph van Richten.
 - The Baron is alive but emotionally despondent. Izek's whereabouts and well-being are unknown; he is being left out of the story for now. A possible Castle Ravenloft death is planning only.
