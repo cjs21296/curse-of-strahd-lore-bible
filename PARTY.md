@@ -1,6 +1,6 @@
 # Party Reference
 
-## Confirmed roster (DM clarification, 2026-10-22)
+## Confirmed roster (DM clarification, 2026-10-23)
 
 | Character | Class / subclass | Ancestry | Player | Level | Lycanthropy |
 |---|---|---|---|---:|---|
@@ -49,7 +49,7 @@ All five characters have just reached level 5.
 ## Persistent party knowledge and obligations
 - Tarokka reading: Traitor — Tome of Strahd; Missionary — Holy Symbol of Ravenkind; Illusionist — Sunsword; Marionette — Strahd's enemy; Mists — Strahd.
 - Party believes Rictavio's wagon contains the Sunsword.
-- Party was told the lycanthropy cure requires the purified heart of a great tree and a solemn prayer from a true priest.
+- Party was told the lycanthropy cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. A 28-day deadline mentioned in one recap remains unverified.
 - Party has a deal with Yoruba involving fruit of the tree.
 - Party said Miranda should be reimbursed as Vallaki recovers.
 - Unresolved: Rictavio, Yoruba's ritual, Father Oppen Heimer, and escaped bandit leaders.
