@@ -20,7 +20,7 @@ Party believes Rictavio's wagon contains the Sunsword; they searched it and told
 
 ### HOOK-004 — Lycanthropy cure
 **Status:** OPEN  
-Three PCs contracted lycanthropy, including Hiro. Cure requires a purified heart of a great tree and solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual.
+Three PCs contracted lycanthropy, including Hiro. Cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual. The 28-day deadline mentioned in one recap remains unverified.
 
 ### HOOK-005 — Hiro's decision about Father Oppen Heimer
 **Status:** DORMANT  
