@@ -24,7 +24,7 @@
 - Guards have largely abandoned posts; residents are hungry and fearful.
 - Father Lucien and the church are potential recipients of supplies, but cannot single-handedly replace civic leadership, public safety, and all social support.
 - The party previously considered transferring Wachter assets or goods to help the church/community. Whether any formal transfer occurred is uncertain.
-- Yoruba's food-growing ritual produced a huge temporary food supply, with a long-term cost to the land; he is now completing another ritual.
+- Yoruba previously created a huge temporary food supply at a long-term cost to the land. He is now completing the same acorn ritual described in the DM clarification addendum; there is no second ritual.
 
 ## Major unresolved arcs
 - **Sunsword:** Tarokka assigned it to the Illusionist. The party believes Rictavio's carnival wagon contains it, searched the wagon, and told Rictavio their suspicion. They did not acquire it. Rictavio distrusts them.
