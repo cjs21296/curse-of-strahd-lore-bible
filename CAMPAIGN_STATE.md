@@ -47,3 +47,14 @@
 - Add verified Granola URLs and timestamps for individual session events in the source index.
 - Exact timestamps for Billy's death, Magic Bullet's death, Set's escape, the loot ledger, and the jack-in-the-box are not verified here.
 - The full historical session sequence and every unused hook have not yet been exhaustively reconstructed.
+
+## DM clarification addendum (2026-10-23)
+- Current party position: bandit sorting area, resting for the morning. Miranda is next, then Vallaki; Yester Hill is the intended destination for cure materials.
+- Lycanthropy cure has three requirements: an Alpha's blood essence given freely; a purified heart of a great tree; and a solemn prayer from a true priest. The party decides how to combine them.
+- Yoruba has one acorn ritual, not two. One day remained. His goal is a retirement orchard from seeds of the purified tree; no dark twist is established.
+- The Tome of Strahd has been acquired but not read/studied as far as the DM knows. The party knows Rictavio is a false name, but does not know he is Rudolph van Richten.
+- The Baron is alive but emotionally despondent. Izek's whereabouts and well-being are unknown; he is being left out of the story for now. A possible Castle Ravenloft death is planning only.
+- Wachterhaus assets were described as moved to a guarded warehouse; the house is mostly furniture. Father Lucien gave the party the original unfiled marriage certificates.
+- The party has not investigated the bandit ledger beyond the session discussion. The jack-in-the-box delivery is only a presumed plan, not completed.
+- No PC has died or been resurrected. The Abbot resurrected the burgomaster's son in Krezk.
+- Every session since recording began was recorded. Use each Granola recording's own timestamp as its date. Only the latest recording URL is indexed here so far.
