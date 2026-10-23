@@ -36,3 +36,9 @@ Add verified timestamps for consequential dialogue and decisions. Do not assume 
 ## Citation convention
 Within session records, use: Source: [Granola transcript](URL) — timestamp HH:MM:SS (verified).
 If unchecked, write "timestamp pending verification" rather than guessing.
+
+## DM chronology clarification (2026-10-23)
+- Every session since recording began has a recording; there were no unrecorded sessions during that period.
+- Use each Granola recording's attached timestamp as its date.
+- If an event cannot be confidently placed in a recording, ask the DM rather than guessing.
+- The other two recording titles and URLs still need to be added to this index.
