@@ -63,8 +63,8 @@ Party left Ireena with the Abbot in Krezk. Check later session history before as
 Jim offered advice/help and a meeting location east of Lake Luna near the Amber Temple. He is secretly a wereraven.
 
 ### HOOK-015 — Crow's soul swallowing
-**Status:** OPEN / mechanics incomplete  
-Crow can swallow souls. Exact thresholds and effects are not documented here; consult DM-specific mechanics or ask before adjudicating.
+**Status:** OPEN / hidden trigger unspent  
+Crow can swallow souls; only dead targets qualify and capacity is infinite. The approximate current count is 13. Every 10 souls grants a permanent increase to one base stat, selected by a d6; the d6-to-stat mapping is unknown. See [Crow mechanics](../items-and-mechanics/crow-mechanics.md).
 
 ### HOOK-016 — Yoruba's Strahd-Eye vision
 **Status:** OPEN  
