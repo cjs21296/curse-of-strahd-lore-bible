@@ -17,7 +17,7 @@ All five characters have just reached level 5.
 - DM-only secret: Noctyra has a hidden relationship to Strahd and is one of his progeny in some sense. Only Noctyra and Strahd know this currently. Keep this out of player-facing notes unless revealed in play.
 
 ## Known equipment (incomplete)
-- Naga: +1 cast-iron shield from George Foreman. An older note says it was upgraded to +3 AC with special effects; confirm which ruling is current.
+- Naga: George Foreman's cast-iron shield; current ruling is +3 AC, once-per-day shield bash for 1d6 fire damage, and food cooked on it is perfect, non-stick, and self-cleaning. This supersedes the original +1 loot note.
 - Jarbes: pitch-black femur believed connected to Khazan, plus the special blank spellbook.
 - Hiro: the cleric uses a holy-symbol censer as his weapon (exact item name/mechanics beyond this description not yet documented).
 - Nyxthryn: Kensei monk; carries a quarterstaff and often fights unarmed.
