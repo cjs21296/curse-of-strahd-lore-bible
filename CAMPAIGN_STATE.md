@@ -1,0 +1,49 @@
+# Current Campaign State
+
+**Snapshot status:** CONTEXT SUMMARY based on campaign context available as of 2026-10-22. The next session described below has not yet happened in the context represented here. Verify source details against Granola before treating them as transcript-audited.
+
+## Immediate position
+- Party has finished a long rest at an abandoned bandit outpost after defeating most of the infomercial-themed bandit leaders.
+- Party level: **5**.
+- Intended next move: return to Miranda Rites, pay her **10 gp** for her grain, return it, then bring remaining recovered supplies to Vallaki's church/community.
+- One day remains before Yoruba completes his ritual.
+- The Miranda visit and supply delivery are **planned, not completed**.
+
+## Recent bandit aftermath
+- **Dead:** Billy Mays, Magic Bullet, George Foreman, Slap Chop.
+- **At large:** Mr. Clean and Set It and Forget It.
+- Set escaped using magic after leaving traps along the route; the party triggered some.
+- A jack-in-the-box marked "DO NOT OPEN," with a bell and a "Set and Forget" note, was a harmless psychological prank.
+- Supplies estimated at **96 gp** total, including grain, food, household goods, clothing, tools, metalware, and 6 gp.
+- The party intends to pay Miranda 10 gp for the grain and donate remaining goods. They said Miranda should be reimbursed as Vallaki recovers.
+- A ledger documents bandit crimes, victims, thefts, killings, rough locations, and disturbing margin notes.
+
+## Vallaki
+- Vallaki is in a political and civic vacuum following the party's destructive involvement in the festival/political conflict and the deaths of Fiona Wachter and household members.
+- The Baron has withdrawn from public life and has not repeated "All will be well" since his appearance of peace broke.
+- Guards have largely abandoned posts; residents are hungry and fearful.
+- Father Lucien and the church are potential recipients of supplies, but cannot single-handedly replace civic leadership, public safety, and all social support.
+- The party previously considered transferring Wachter assets or goods to help the church/community. Whether any formal transfer occurred is uncertain.
+- Yoruba's food-growing ritual produced a huge temporary food supply, with a long-term cost to the land; he is now completing another ritual.
+
+## Major unresolved arcs
+- **Sunsword:** Tarokka assigned it to the Illusionist. The party believes Rictavio's carnival wagon contains it, searched the wagon, and told Rictavio their suspicion. They did not acquire it. Rictavio distrusts them.
+- **Strahd:** He has personally encountered the party. He rode a supernatural shadow horse, used Sleep to incapacitate two PCs, and left after warning them to become better prepared.
+- **Lycanthropy cure:** Three PCs contracted lycanthropy, including Hiro. They were told the cure requires the purified heart of a great tree and a solemn prayer from a true priest. Father Oppen Heimer directed them toward Yester Hill; Yoruba believes druidic archives there may hold a purification ritual.
+- **Father Oppen Heimer:** Hiro has not decided whether Heimer deserves to die and said he needs to pray on it. Naga stopped Hiro from harming him.
+- **Yoruba:** The party made a deal involving fruit of the tree. One day remained before his ritual was complete.
+- **Khazan's spellbook and bone:** Jarbes has a black femur from Death House, believed connected to Khazan, and a special blank spellbook is in play. See mechanics page; verify current unlock state.
+- **Strahd's enemy:** Tarokka card was the Marionette. Identity is not confirmed in available context. Rictavio is not the designated enemy.
+- **Escaped bandits:** Mr. Clean and Set It and Forget It remain at large.
+- **Crow:** Eldritch chicken that can swallow souls; consult mechanics notes before adjudicating details.
+
+## Next session — planned, not canon
+1. Return to Miranda and pay 10 gp for her grain.
+2. Deliver recovered supplies to Father Lucien/church and coordinate distribution.
+3. Let players choose how to spend the remaining day in Vallaki.
+4. Yoruba's ritual is expected to complete after that day, assuming no new events alter the timeline.
+
+## Evidence gaps
+- Add verified Granola URLs and timestamps for individual session events in the source index.
+- Exact timestamps for Billy's death, Magic Bullet's death, Set's escape, the loot ledger, and the jack-in-the-box are not verified here.
+- The full historical session sequence and every unused hook have not yet been exhaustively reconstructed.
