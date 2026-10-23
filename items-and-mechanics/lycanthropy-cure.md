@@ -13,8 +13,14 @@ The party must decide how to bring these requirements together. The DM has delib
 - The party's next intended destination is Yester Hill to seek the cure materials.
 - Hiro, Naga, and Noctyra have lycanthropy.
 
-## Deadline mentioned in one recap
-The September 24, 2026 Granola summary mentions a prayer before the first moon and a 28-day deadline. This deadline has not been confirmed elsewhere by the DM; do not enforce it as an active countdown until confirmed. See [Continuity gaps](../CONTINUITY_GAPS.md).
+## Confirmed deadline — active countdown
+Father Oppen Heimer confirmed that the party has **28 days to complete the cure before the first turn**. If the cure is not completed before the first turn, the transformation becomes permanent.
+
+- **Current count: Day 4 of 28** as of the campaign snapshot on 2026-10-23.
+- This is a real, active countdown, not merely an unverified note.
+- The party has **24 days remaining** after Day 4, assuming the day count is tracked as elapsed/current day rather than inclusive remaining days. Use the DM's day-by-day tracking at the table to avoid off-by-one confusion.
+- Update the current day in `CAMPAIGN_STATE.md` after each in-game day or any time the DM clarifies the timeline.
+- This deadline was confirmed by Father Oppen Heimer; it supersedes older notes that called the deadline unverified.
 
 ## Prayer requirement
 Hiro is himself a priest, but being a priest alone does not guarantee success. The prayer must be solemn and sincere. A flippant, simplistic, or values-inconsistent prayer (for example, merely declaring "burn all vampires") may fail at the DM's discretion.
