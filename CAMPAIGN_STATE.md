@@ -57,4 +57,4 @@
 - Wachterhaus assets were described as moved to a guarded warehouse; the house is mostly furniture. Father Lucien gave the party the original unfiled marriage certificates.
 - The party has not investigated the bandit ledger beyond the session discussion. The jack-in-the-box delivery is only a presumed plan, not completed.
 - No PC has died or been resurrected. The Abbot resurrected the burgomaster's son in Krezk.
-- Every session since recording began was recorded. Use each Granola recording's own timestamp as its date. Only the latest recording URL is indexed here so far.
+- Every session since recording began was recorded. Use each Granola recording's own timestamp as its date. All three recordings returned by the current Granola search are listed in [the source index](sources/SESSION_SOURCE_INDEX.md); the connected search reported a 30-day history limit.
