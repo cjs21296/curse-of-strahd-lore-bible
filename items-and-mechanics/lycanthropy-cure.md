@@ -13,6 +13,9 @@ The party must decide how to bring these requirements together. The DM has delib
 - The party's next intended destination is Yester Hill to seek the cure materials.
 - Hiro, Naga, and Noctyra have lycanthropy.
 
+## Deadline mentioned in one recap
+The September 24, 2026 Granola summary mentions a prayer before the first moon and a 28-day deadline. This deadline has not been confirmed elsewhere by the DM; do not enforce it as an active countdown until confirmed. See [Continuity gaps](../CONTINUITY_GAPS.md).
+
 ## Prayer requirement
 Hiro is himself a priest, but being a priest alone does not guarantee success. The prayer must be solemn and sincere. A flippant, simplistic, or values-inconsistent prayer (for example, merely declaring "burn all vampires") may fail at the DM's discretion.
 
