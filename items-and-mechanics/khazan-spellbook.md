@@ -1,21 +1,18 @@
 # Khazan's Femur and Blank Spellbook
 
-**Status:** Homebrew concept established; verify exact implementation and current unlocks against table notes.
+**Status:** Some mechanics are established; exact spellbook contents have a known gap.
 
 ## Femur
 - Jarbes has a pitch-black femur from Death House, slightly too long, intended to be Khazan's lost leg bone.
-- Original concept: the bone is magically sealed. The antimagic field in Khazan's Tower nullifies the seal and forces attunement to Jarbes; it then lets him cast within the tower's antimagic field because it recognizes him as Khazan.
-- Do not add a new hidden chamber after the party has left the tower without a supported reason.
+- Jarbes was **force-attuned to the femur while asleep**.
+- The femur can cast the equivalent of **Identify**: the DM described it as the ability to use Investigation or Insight, whichever reveals an item's properties. Exact action/skill wording can be clarified at the table.
+- Earlier concept: the bone's seal is nullified by the antimagic field in Khazan's Tower, allowing the bone to force-attune Jarbes; it recognizes him as Khazan and allows him to cast within the tower's antimagic field. Keep the exact interaction tied to established table rulings.
 
 ## Blank spellbook
 - Esmerelda found a pristine, intricately made blank spellbook with gold glyphs, unlike the tower's other contents.
-- Jarbes can use a special Identify via the bone once per long rest for free.
-- The book remains blank until an authority opens it. Jarbes is the authority because the bone force-attunes him.
-- Progression concept: apprentice clearance initially exposes 1st- and 2nd-level spells and snarky Khazan notes; higher sections remain blocked with messages such as "You lack authority" and "ACCESS REQUIRES SENIOR AUTHORIZATION."
-- Lichdom research is archived and unlocks at milestones.
-- Suggested level-4 spells discussed: Misty Step, Mirror Image, Arcane Lock, Gentle Repose, Comprehend Languages, Feather Fall, Alarm, Tenser's Floating Disk. These were suggestions, not confirmed additions.
+- The book gave Jarbes **three spells**. Their names are currently forgotten and must remain a **GAP IN KNOWLEDGE** until the DM recovers or replaces them.
+- Do not silently substitute the earlier suggestions below for the three spells actually granted.
+- Progression concept: the book remains blank until an authority opens it. Jarbes is the authority because the bone force-attuned him. Apprentice clearance can expose 1st- and 2nd-level spells and snarky Khazan notes; higher sections can remain blocked with messages such as "You lack authority" and "ACCESS REQUIRES SENIOR AUTHORIZATION." Lichdom research may be archived for later milestones.
 
-## Open questions
-- Exact current attunement and whether the book has revealed spells.
-- Which milestones unlock further authorization.
-- Exact item text before adjudicating exceptions to antimagic.
+## Previously suggested spells — not confirmed as granted
+Misty Step, Mirror Image, Arcane Lock, Gentle Repose, Comprehend Languages, Feather Fall, Alarm, and Tenser's Floating Disk were discussed as possible additions. They are suggestions only, not a record of the three spells already given.
