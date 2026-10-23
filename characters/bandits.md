@@ -14,7 +14,7 @@ A comedy-themed group inspired by infomercial brands/personas, but they fight as
 ### George Foreman — DEAD
 - Fighter with fire-enchanted cast-iron shield.
 - Loot: chain mail, +1 cast-iron shield, heavy gauntlets.
-- Shield upgraded at table to +3 AC; once per day shield bash deals 1d6 fire damage. Meat cooked on it tastes perfect; it is non-stick/self-cleaning. Tanya carries it.
+- Shield upgraded at table to +3 AC; once per day shield bash deals 1d6 fire damage. Meat cooked on it tastes perfect; it is non-stick/self-cleaning. Tonya carries it.
 
 ### Slap Chop — DEAD
 - Monk with two scimitars and loose clothing; original concept inflicted blade-like wounds and punished casters.
