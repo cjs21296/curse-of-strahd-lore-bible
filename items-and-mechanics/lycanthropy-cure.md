@@ -18,7 +18,6 @@ Father Oppen Heimer confirmed that the party has **28 days to complete the cure 
 
 - **Current count: Day 4 of 28** as of the campaign snapshot on 2026-10-23.
 - This is a real, active countdown, not merely an unverified note.
-- The party has **24 days remaining** after Day 4, assuming the day count is tracked as elapsed/current day rather than inclusive remaining days. Use the DM's day-by-day tracking at the table to avoid off-by-one confusion.
 - Update the current day in `CAMPAIGN_STATE.md` after each in-game day or any time the DM clarifies the timeline.
 - This deadline was confirmed by Father Oppen Heimer; it supersedes older notes that called the deadline unverified.
 
