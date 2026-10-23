@@ -21,4 +21,4 @@ Use this file as a short index of unresolved details. It does not replace the re
 - Crow's hidden transformation aftermath is undefined.
 
 ## Source limitations
-Three Granola summaries are indexed, but detailed event timestamps have not been verified. The connected search reported a 30-day history limit. Keep the earlier Vallaki food-growth effect separate from Yoruba's single ongoing acorn ritual.
+Three Granola summaries are indexed, but detailed event timestamps have not been verified. The older [DM clarification file](dm-planning/DM_CLARIFICATIONS_2026-10-23.md) still contains a stale sentence saying only one recording is indexed; the source index and dated session archives are the current record. The connected search reported a 30-day history limit. Keep the earlier Vallaki food-growth effect separate from Yoruba's single ongoing acorn ritual.
