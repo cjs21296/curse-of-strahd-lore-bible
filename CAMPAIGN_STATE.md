@@ -29,13 +29,13 @@
 ## Major unresolved arcs
 - **Sunsword:** Tarokka assigned it to the Illusionist. The party believes Rictavio's carnival wagon contains it, searched the wagon, and told Rictavio their suspicion. They did not acquire it. Rictavio distrusts them.
 - **Strahd:** He has personally encountered the party. He rode a supernatural shadow horse, used Sleep to incapacitate two PCs, and left after warning them to become better prepared.
-- **Lycanthropy cure:** Three PCs contracted lycanthropy, including Hiro. They were told the cure requires the purified heart of a great tree and a solemn prayer from a true priest. Father Oppen Heimer directed them toward Yester Hill; Yoruba believes druidic archives there may hold a purification ritual.
+- **Lycanthropy cure:** Hiro, Naga, and Noctyra have lycanthropy. The cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer directed the party toward Yester Hill; Yoruba believes druidic archives there may hold a purification ritual. A 28-day deadline mentioned in the September 24 summary remains unverified.
 - **Father Oppen Heimer:** Hiro has not decided whether Heimer deserves to die and said he needs to pray on it. Naga stopped Hiro from harming him.
 - **Yoruba:** The party made a deal involving fruit of the tree. One day remained before his ritual was complete.
 - **Khazan's spellbook and bone:** Jarbes has a black femur from Death House, believed connected to Khazan, and a special blank spellbook is in play. See mechanics page; verify current unlock state.
 - **Strahd's enemy:** Tarokka card was the Marionette. Identity is not confirmed in available context. Rictavio is not the designated enemy.
 - **Escaped bandits:** Mr. Clean and Set It and Forget It remain at large.
-- **Crow:** Eldritch chicken that can swallow souls; consult mechanics notes before adjudicating details.
+- **Crow:** Eldritch chicken that can swallow souls; only dead targets qualify, capacity is infinite, and the approximate count is 13. Every 10 souls consumed permanently increases one base stat, selected by a d6; the stat mapping is unknown. Hidden trigger: when Hiro reaches 0 HP, Crow transforms into a Vrock and attacks nearby creatures, prioritizing enemies, allies, then innocents. The trigger has not occurred; see [Crow mechanics](items-and-mechanics/crow-mechanics.md).
 
 ## Next session — planned, not canon
 1. Return to Miranda and pay 10 gp for her grain.
@@ -44,7 +44,9 @@
 4. Yoruba's ritual is expected to complete after that day, assuming no new events alter the timeline.
 
 ## Evidence gaps
-- Add verified Granola URLs and timestamps for individual session events in the source index.
+- Three Granola recordings are indexed, but summaries have not been audited against full transcripts and individual event timestamps remain unverified.
+- The September 24 summary leaves the marriage-certificate message status and possible 28-day cure deadline unclear. The October 16 summary and later retelling disagree about who took 54 damage in one turn.
+- See [Continuity gaps](CONTINUITY_GAPS.md) for the active verification list.
 - Exact timestamps for Billy's death, Magic Bullet's death, Set's escape, the loot ledger, and the jack-in-the-box are not verified here.
 - The full historical session sequence and every unused hook have not yet been exhaustively reconstructed.
 
