@@ -16,8 +16,10 @@ A private, version-controlled campaign reference for the DM. This repository sep
 - [Items and mechanics](items-and-mechanics/README.md) — magic items, curses, and homebrew rules.
 - [DM planning](dm-planning/README.md) — next-session plan and non-canon brainstorming.
 - [Session source index](sources/SESSION_SOURCE_INDEX.md) — three indexed Granola recordings, source links, and timestamp verification queue.
-- [Latest session record](sessions/session-latest-bandit-outpost.md) — most recent session represented in the available context.
+- [Latest session record](sessions/session-2026-10-16-loot-haul-and-camp-setup.md) — most recent recorded session.
+- [Continuity gaps](CONTINUITY_GAPS.md) — unresolved source conflicts and unknowns that may affect play.
 - [Session template](templates/SESSION_TEMPLATE.md), [NPC template](templates/NPC_TEMPLATE.md), and [hook template](templates/HOOK_TEMPLATE.md).
+- [Archived sessions](sessions/) — dated session summaries linked to their Granola sources.
 
 ## Canon status labels
 - **CONFIRMED** — directly established in play or explicitly confirmed by the DM.
