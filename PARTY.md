@@ -19,7 +19,8 @@ All five characters have just reached level 5.
 ## Known equipment (incomplete)
 - Naga: +1 cast-iron shield from George Foreman. An older note says it was upgraded to +3 AC with special effects; confirm which ruling is current.
 - Jarbes: pitch-black femur believed connected to Khazan, plus the special blank spellbook.
-- Nyxthryn: quarterstaff, often fights unarmed, and a mace/holy-symbol hybrid possibly called a censer; exact name and mechanics unknown.
+- Hiro: the cleric uses a holy-symbol censer as his weapon (exact item name/mechanics beyond this description not yet documented).
+- Nyxthryn: Kensei monk; carries a quarterstaff and often fights unarmed.
 - Noctyra: generally uses a crossbow; exact type and ammunition count unknown.
 - Other loot ownership is not fully audited.
 
