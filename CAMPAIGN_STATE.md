@@ -1,6 +1,6 @@
 # Current Campaign State
 
-**Snapshot status:** CONTEXT SUMMARY based on campaign context available as of 2026-10-22. The next session described below has not yet happened in the context represented here. Verify source details against Granola before treating them as transcript-audited.
+**Snapshot status:** CONTEXT SUMMARY as of 2026-10-23. The latest recorded session is 2026-10-16; the group plays Fridays, and the DM confirms no session has occurred since then. The next-session actions below remain planned, not completed. The three indexed Granola notes are summaries, not timestamp-audited transcripts.
 
 ## Immediate position
 - Party has finished a long rest at an abandoned bandit outpost after defeating most of the infomercial-themed bandit leaders.
