@@ -6,7 +6,7 @@ A private, version-controlled campaign reference for the DM. This repository sep
 - [Current campaign state](CAMPAIGN_STATE.md) — authoritative snapshot of the latest known state.
 - [Timeline](TIMELINE.md) — major events in rough chronological order.
 - [Party](PARTY.md) — party status, items, and persistent character arcs.
-- [DM clarifications (2026-10-23)](dm-planning/DM_CLARIFICATIONS_2026-10-23.md) — authoritative answers to continuity questions and explicit knowledge gaps.
+- [DM clarifications (2026-10-23)](dm-planning/DM_CLARIFICATIONS_2026-10-23.md) — authoritative answers, unresolved source conflicts, and explicit knowledge gaps.
 - [Continuity protocol](CONTINUITY_PROTOCOL.md) — rules for preserving canon and handling ambiguity.
 - [Open hooks](hooks/OPEN_HOOKS.md) — unresolved leads, promises, and active situations.
 - [Resolved hooks](hooks/RESOLVED_HOOKS.md) — completed objectives and outcomes.
@@ -15,7 +15,7 @@ A private, version-controlled campaign reference for the DM. This repository sep
 - [Locations index](locations/README.md) — places with established campaign details.
 - [Items and mechanics](items-and-mechanics/README.md) — magic items, curses, and homebrew rules.
 - [DM planning](dm-planning/README.md) — next-session plan and non-canon brainstorming.
-- [Session source index](sources/SESSION_SOURCE_INDEX.md) — Granola transcript references and verification queue.
+- [Session source index](sources/SESSION_SOURCE_INDEX.md) — three indexed Granola recordings, source links, and timestamp verification queue.
 - [Latest session record](sessions/session-latest-bandit-outpost.md) — most recent session represented in the available context.
 - [Session template](templates/SESSION_TEMPLATE.md), [NPC template](templates/NPC_TEMPLATE.md), and [hook template](templates/HOOK_TEMPLATE.md).
 
@@ -29,4 +29,4 @@ A private, version-controlled campaign reference for the DM. This repository sep
 ## Golden rule
 A plan is not canon. A rumor is not truth. What a player knows is not necessarily what the character knows. If uncertain, preserve the uncertainty and ask the DM.
 
-This is an evolving record. The initial population is based on campaign notes and conversation context currently available; it is not a claim that every historical session has been recovered. Source links and timestamps should be added as the original Granola transcripts are reviewed.
+This is an evolving record. The three Granola notes currently indexed are summaries, not proof that all historical details have been transcript-verified. The connected search reported a 30-day history limit. Use the source index and DM clarification file to track unresolved conflicts; never treat a plan as a completed event.
