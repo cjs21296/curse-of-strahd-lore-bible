@@ -8,7 +8,7 @@ A comedy-themed group inspired by infomercial brands/personas, but they fight as
 
 ### Billy Mays — DEAD
 - Charismatic bard/leader; buffs allies with "But Wait, There's More," commands allies, and can reroll misses (stat-block concept).
-- Took 54 damage in one round and died. Death quote was a variation of "Wait, there's no refunds."
+- Died after coordinated attacks. Death quote was a variation of "Wait, there's no refunds." **Damage attribution unresolved:** the October 16 summary says Mr. Clean took 54 damage in a prior turn, while another retelling attributes 54 damage to Billy. Do not treat Billy's exact damage total as confirmed.
 - Loot: studded leather, salesman's saber (rapier), light crossbow, 20 bolts, signet whistle that screams Billy's catchphrase when blown.
 
 ### George Foreman — DEAD
