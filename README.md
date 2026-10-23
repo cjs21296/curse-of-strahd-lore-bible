@@ -6,6 +6,7 @@ A private, version-controlled campaign reference for the DM. This repository sep
 - [Current campaign state](CAMPAIGN_STATE.md) — authoritative snapshot of the latest known state.
 - [Timeline](TIMELINE.md) — major events in rough chronological order.
 - [Party](PARTY.md) — party status, items, and persistent character arcs.
+- [DM clarifications (2026-10-23)](dm-planning/DM_CLARIFICATIONS_2026-10-23.md) — authoritative answers to continuity questions and explicit knowledge gaps.
 - [Continuity protocol](CONTINUITY_PROTOCOL.md) — rules for preserving canon and handling ambiguity.
 - [Open hooks](hooks/OPEN_HOOKS.md) — unresolved leads, promises, and active situations.
 - [Resolved hooks](hooks/RESOLVED_HOOKS.md) — completed objectives and outcomes.
