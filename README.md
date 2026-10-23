@@ -1,7 +1,31 @@
 # Curse of Strahd — Lore Bible
 
-Private, version-controlled campaign reference. This repository separates table canon from current state, player knowledge, and DM planning.
+A private, version-controlled campaign reference for the DM. This repository separates what happened at the table from what is planned, brainstormed, or still uncertain.
 
-Start with CAMPAIGN_STATE.md, TIMELINE.md, PARTY.md, hooks/OPEN_HOOKS.md, characters/NPC_INDEX.md, sources/SESSION_SOURCE_INDEX.md, and CONTINUITY_PROTOCOL.md.
+## Start here
+- [Current campaign state](CAMPAIGN_STATE.md) — authoritative snapshot of the latest known state.
+- [Timeline](TIMELINE.md) — major events in rough chronological order.
+- [Party](PARTY.md) — party status, items, and persistent character arcs.
+- [Continuity protocol](CONTINUITY_PROTOCOL.md) — rules for preserving canon and handling ambiguity.
+- [Open hooks](hooks/OPEN_HOOKS.md) — unresolved leads, promises, and active situations.
+- [Resolved hooks](hooks/RESOLVED_HOOKS.md) — completed objectives and outcomes.
+- [Shelved ideas](hooks/ABANDONED_IDEAS.md) — explicitly abandoned/shelved content.
+- [NPC index](characters/NPC_INDEX.md) — character directory and status.
+- [Locations index](locations/README.md) — places with established campaign details.
+- [Items and mechanics](items-and-mechanics/README.md) — magic items, curses, and homebrew rules.
+- [DM planning](dm-planning/README.md) — next-session plan and non-canon brainstorming.
+- [Session source index](sources/SESSION_SOURCE_INDEX.md) — Granola transcript references and verification queue.
+- [Latest session record](sessions/session-latest-bandit-outpost.md) — most recent session represented in the available context.
+- [Session template](templates/SESSION_TEMPLATE.md), [NPC template](templates/NPC_TEMPLATE.md), and [hook template](templates/HOOK_TEMPLATE.md).
 
-Golden rule: a plan is not canon; a rumor is not truth; player knowledge is not necessarily character knowledge. When uncertain, preserve uncertainty and ask the DM.
+## Canon status labels
+- **CONFIRMED** — directly established in play or explicitly confirmed by the DM.
+- **CONTEXT SUMMARY** — established campaign context available to the assistant, but original transcript has not yet been linked/verified here.
+- **PLANNING / NON-CANON** — a proposed future scene or idea, not an event.
+- **UNVERIFIED** — needs checking against a transcript or DM confirmation.
+- **CONFLICT** — sources disagree; do not silently choose one.
+
+## Golden rule
+A plan is not canon. A rumor is not truth. What a player knows is not necessarily what the character knows. If uncertain, preserve the uncertainty and ask the DM.
+
+This is an evolving record. The initial population is based on campaign notes and conversation context currently available; it is not a claim that every historical session has been recovered. Source links and timestamps should be added as the original Granola transcripts are reviewed.
