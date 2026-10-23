@@ -7,7 +7,7 @@
 Traveling carnival performer using the name Rictavio.
 
 ## DM-only truth
-Secretly a highly capable vampire hunter. Keep this separate from what the party has established.
+DM-only truth: secretly a highly capable vampire hunter and Rudolph van Richten. The party knows 'Rictavio' is a false name, but does not know he is Rudolph van Richten. Keep this separate from what the party has established.
 
 ## Party knowledge and last interaction
 - Tarokka assigned the Sunsword to the Illusionist.
