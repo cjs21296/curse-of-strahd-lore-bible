@@ -7,7 +7,7 @@ Keep links to original Granola recordings even when summaries change. The date a
 ### 1. Loot haul and camp setup
 - **Recording date:** 2026-10-16, 6:33 PM CDT
 - **URL:** https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc
-- **Session record:** [Latest bandit outpost session](../sessions/session-latest-bandit-outpost.md)
+- **Session record:** [Dated session record](../sessions/session-2026-10-16-loot-haul-and-camp-setup.md)
 - **Main topics:** Infomercial bandit combat; Billy Mays; pursuit of Set It and Forget It and Magic Bullet; trap gauntlet; camp loot; magic items; shield bash ruling; long rest; level 5; next-session plans.
 - **Status:** Recording identified. Detailed in-session timestamps remain unverified.
 
@@ -15,13 +15,15 @@ Keep links to original Granola recordings even when summaries change. The date a
 - **Recording date:** 2026-10-02, 6:03 PM CDT
 - **URL:** https://notes.granola.ai/d/57cf66b4-fba7-459d-a177-7dc47544ca25
 - **Main topics:** Campaign recap for Tanya; wolf senses activated; tracking a disappearing woman; following the scent; ambush setup and initiative; combat rounds; George Foreman's defeat; scheduling and next steps.
-- **Status:** Recording identified. A dedicated session record and detailed event timestamps have not yet been added.
+- **Session record:** [Dated session record](../sessions/session-2026-10-02-game-night-character-recap.md)
+- **Status:** Summary archived; detailed event timestamps remain unverified.
 
 ### 3. Campaign recap and next steps
 - **Recording date:** 2026-09-24, 6:33 PM CDT
 - **URL:** https://notes.granola.ai/d/58ea9839-75db-4641-be96-5d6847794c6c
 - **Main topics:** Vallaki's state; church visit involving Noctyra and Nix; negotiation with Father Lucien; Yoruba and the camp; Miranda Rites; the infomercial bandit group; Yoruba's deal and decision to stay behind; next steps.
-- **Status:** Recording identified. A dedicated session record and detailed event timestamps have not yet been added.
+- **Session record:** [Dated session record](../sessions/session-2026-09-24-campaign-recap.md)
+- **Status:** Summary archived; detailed event timestamps remain unverified.
 
 ## Event timestamp verification queue
 Add verified in-recording timestamps to the appropriate session record for:
