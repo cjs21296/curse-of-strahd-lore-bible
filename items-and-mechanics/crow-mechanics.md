@@ -1,14 +1,26 @@
 # Crow — Soul-Swallowing Mechanics
 
 ## Established premise
-Crow is an eldritch chicken that can swallow souls. It vanishes during combat and reappears on a shoulder or at day's end. Most people do not seem to register it normally.
+Crow is an eldritch chicken that haunts/follows Hiro as a strange, unattuned familiar or pet. Crow can technically swallow any soul, but the running table bit is that he consumes souls of Hiro's enemies, especially those Hiro personally kills.
 
-## Missing mechanical details
-The available summary does not include finalized rules for:
-- What qualifies as a soul Crow can swallow.
-- Whether the target must be dead and how capture works.
-- Soul capacity or thresholds.
-- Effects on Crow, the associated PC, or the swallowed soul.
-- Milestones, corruption, or reveal schedule.
+## Soul eligibility and capacity
+- A target must die to qualify; living targets do not qualify.
+- Crow can hold an infinite number of souls.
+- The DM estimates Crow has consumed approximately 13 souls, but tracking has been inconsistent. Treat the count as approximate.
+- For every 10 souls consumed, Crow permanently increases one base ability score. Roll 1d6 to determine which ability score increases.
+- The mapping from d6 result to ability score is not documented. Ask the DM before applying future increases; do not invent a mapping or retroactively guess past increases.
 
-Do not invent these as canon. Ask the DM or retrieve the original mechanics discussion before applying a new effect.
+## Hidden zero-HP trigger
+**DM-only / not yet triggered:** When Hiro reaches 0 HP, Crow transforms into a Vrock and attacks nearby creatures. Target priority is enemies first, allies second, and innocents third. The party has not witnessed this. Preserve the surprise unless the DM chooses to foreshadow it.
+
+## Behavior and presentation
+- Crow disappears during fights and reappears on a shoulder or at the end of the day.
+- Most people seem socially unaware of Crow's presence.
+- Crow is strange and uncomfortable, not pitiable.
+- Crow is uncomfortable around Jim and behaves like a child tugging a parent away. This should not alienate Jim.
+
+## Tracking gaps
+- Approximate current soul count: around 13.
+- The d6-to-ability-score mapping is unknown.
+- The precise wording and duration of stat increases are not recorded.
+- Whether and how the Vrock transformation ends, and what happens to Crow afterward, remain unestablished.
