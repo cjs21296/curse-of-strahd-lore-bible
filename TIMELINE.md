@@ -1,6 +1,6 @@
 # Campaign Timeline
 
-**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Do not invent dates or assign individual events to a recording unless supported by that recording. The only recording URL currently indexed in this repository is the latest bandit-outpost session, so the earlier-session chronology remains broad until the other recordings are indexed.
+**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Do not invent dates or assign individual events to a recording unless supported by that recording. Three Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, and 2026-10-16. Their summaries help anchor the recent chronology, but event-level timestamps remain unverified.
 
 ## Campaign start and early Barovia
 - This was the DM's first-ever session. The campaign began with **Death House**, with small gag modifications such as ghosts or memories appearing whenever characters sat in chairs.
@@ -28,7 +28,7 @@
 - Esmerelda left to look for her teacher Rictavio in the northern mountain ranges, likely while hunting a less powerful vampire clan. This is her probable current direction, not a precisely confirmed location.
 
 ## Latest recorded session — bandit outpost
-- The latest indexed recording is "Loot haul and camp setup," dated 2026-10-16 according to available context. See [the session record](sessions/session-latest-bandit-outpost.md).
+- The latest indexed recording is "Loot haul and camp setup," dated 2026-10-16. See [the session record](sessions/session-latest-bandit-outpost.md) and [the original Granola note](https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc). Earlier indexed summaries: [Campaign recap and next steps (2026-09-24)](https://notes.granola.ai/d/58ea9839-75db-4641-be96-5d6847794c6c) and [Game night character recap (2026-10-02)](https://notes.granola.ai/d/57cf66b4-fba7-459d-a177-7dc47544ca25).
 - Four of six infomercial-themed bandit leaders are dead: George Foreman, Slap Chop, Billy Mays, and Magic Bullet. Mr. Clean and Set It and Forget It escaped.
 - The party recovered supplies and a ledger, then completed a long rest at the abandoned bandit outpost.
 - All five PCs reached level 5.
