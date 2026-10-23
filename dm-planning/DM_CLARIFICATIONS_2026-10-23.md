@@ -69,7 +69,7 @@ The three requirements are:
 2. A purified heart of a great tree.
 3. A solemn prayer from a true priest.
 
-The party must decide how to combine them. Hiro is technically a priest, but the prayer needs to be solemn and sincere; a flippant or values-inconsistent prayer may fail. The exact procedure remains open.
+The party must decide how to combine them. Hiro is technically a priest, but the prayer needs to be solemn and sincere; a flippant or values-inconsistent prayer may fail. The exact procedure remains open. Father Oppen Heimer confirmed that the cure must be completed before the first turn; otherwise the transformation becomes permanent. The active countdown is Day 4 of 28 as of 2026-10-23.
 
 ## 7. Items and rules
 - Naga's cast-iron shield is **+3 AC** because the shield's AC bonus was upgraded from +2 to +3. Once per day, a shield bash deals 1d6 fire damage. Food cooked on it tastes perfect; it is non-stick and self-cleaning.
