@@ -21,5 +21,8 @@ Her missing soul left her an empty vessel. She does not naturally experience/pro
 ## Bronze necklace — working concept, not revealed origin
 A small bronze plate, roughly 2.5 by 5 inches, on a leather string, with no inscription. Its origin has not been described in-world. The DM's current idea is that it is an otherwise ordinary magical artifact that reads a person's emotions, almost like a therapist reflecting them back. Because Noctyra lacks parts of her soul, the function changes for her and the necklace acts as a compass. Treat this as a working concept, not fully finalized mechanics or established origin.
 
+## Transcript note — 2026-10-02
+During the bandit-tracking session, Noctyra tried to tap into her emotions while engaging with her lycanthropy. The DM described her as having three charges of sadness/sorrow and framed her wolf imagery as disappointment, with a wolf that reminded her of her father. This is a recorded roleplay moment, not a finalized transformation trigger or new mechanic.
+
 ## Character arc
 Noctyra is trying to recover the scattered fragments of her soul. Each permanent recovery may grant a very minor bonus to skills or checks. Exact bonuses and recovery rules are not yet established. Keep this personal subplot alongside the shared campaign rather than making her the main character.
