@@ -19,7 +19,7 @@ All five characters are level 5.
 
 ## Known equipment and companions (incomplete)
 - Naga's celestial warhorse is named **Fezzik**, after Fezzik, the character portrayed by Andre the Giant in *The Princess Bride*. Naga chose the name because of the horse's massive size; “Super Majestic Andre the Giant” is a humorous aside, not a separate identity.
-- Confirmed Fezzik mechanics: bonus-action healing; if Naga drops to 0 HP, Fezzik stands over her body; telepathic bond; Intelligence 6. Healing amount, range, duration, and other statistics are not documented here and must not be inferred.
+- Confirmed Fezzik details: bonus-action healing; if Naga drops to 0 HP, Fezzik stands over her body and protects her; telepathic bond; Intelligence 6. The October 23 transcript also says Fezzik can redirect health to another creature and disappears at 0 HP and can be resummoned, but the exact health-transfer mechanic and body/disappearance details are unclear. Do not invent healing amounts, range, duration, or other statistics.
 - Naga: George Foreman's cast-iron shield; current ruling is +3 AC, once-per-day shield bash for 1d6 fire damage, and food cooked on it is perfect, non-stick, and self-cleaning. This supersedes the original +1 loot note.
 - Jarbes: pitch-black femur believed connected to Khazan, plus the special blank spellbook.
 - Hiro: the cleric uses a holy-symbol censer as his weapon (exact item name/mechanics beyond this description not yet documented).
