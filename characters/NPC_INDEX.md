@@ -6,8 +6,8 @@ Status reflects latest available context; transcript verification remains pendin
 |---|---|---|---|
 | Strahd von Zarovich | Alive; active antagonist | Has personally met the party | [Strahd](strahd.md) |
 | Rictavio / Rudolph van Richten | Alive; wary | Party suspects his wagon contains Sunsword | [Rictavio](rictavio.md) |
-| Father Lucien | Alive | Church may receive supplies and support relief | [Father Lucien](father-lucien.md) |
-| Miranda Rites | Alive | Husband killed by bandits; party plans to reimburse her | [Miranda](miranda-rites.md) |
+| Father Lucien | Alive; proxy for Wachter estate assets | Received donated food/supplies; church cellar is the relief hub | [Father Lucien](father-lucien.md) |
+| Miranda Rites | Alive | Paid 10 gp; cart and grain returned on 2026-10-23 | [Miranda](miranda-rites.md) |
 | Yoruba | Alive | Druid collaborator; ritual pending | [Yoruba](yoruba.md) |
 | Father Oppen Heimer | Alive | Hiro paused before harming him | [Oppen Heimer](father-oppen-heimer.md) |
 | Jim | Alive; mysterious ally | Friendly warning-giver; secretly a wereraven | [Jim](jim.md) |
@@ -21,7 +21,7 @@ Status reflects latest available context; transcript verification remains pendin
 | George Foreman | Dead | Bandit leader; shield remains with Tanya | [Bandits](bandits.md) |
 | Slap Chop | Dead | Bandit leader; dual-scimitar monk | [Bandits](bandits.md) |
 | Fiona Wachter | Dead | Killed by party during Vallaki arc | [Vallaki NPCs](vallaki-npcs.md) |
-| Baron Vallakovich | Status needs confirmation | Withdrew from public life | [Vallaki NPCs](vallaki-npcs.md) |
+| Baron Vallakovich | Alive; emotionally despondent | Met party on 2026-10-23; signed estate paperwork | [Vallaki NPCs](vallaki-npcs.md) |
 | Izek Strazni | Status needs confirmation | DM-only truth: Ireena's brother | [Vallaki NPCs](vallaki-npcs.md) |
 | Crow | Active; eldritch chicken | Can swallow souls; mechanics incomplete | [Crow](crow.md) |
 
