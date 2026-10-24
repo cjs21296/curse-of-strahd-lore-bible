@@ -6,12 +6,12 @@ This is a working register from available campaign context, not an exhaustive tr
 
 ## Active / immediate
 ### HOOK-001 — Return supplies to Vallaki
-**Status:** ACTIVE (planned next session)  
-The party intends to pay Miranda 10 gp for her grain and return it, then deliver remaining supplies to the church/community. Not yet completed at the latest recorded point.
+**Status:** RESOLVED  
+The party paid Miranda Rites 10 gp, returned her cart, and delivered food and recovered supplies to the Vallaki church cellar. Father Lucien estimates the food will cover approximately two weeks at two meals per day. Future distribution and wider relief remain open.
 
 ### HOOK-002 — Yoruba's pending ritual
 **Status:** ACTIVE  
-One day remained before Yoruba completes his ritual. Confirm exact nature/timing against the latest session record. The party's deal involves fruit of the tree.
+One day remained before Yoruba completes his single acorn ritual at the latest report. The party expects to return after completion. Their deal involves fruit of the tree.
 
 ## Open
 ### HOOK-003 — Sunsword and Rictavio
@@ -19,8 +19,8 @@ One day remained before Yoruba completes his ritual. Confirm exact nature/timing
 Party believes Rictavio's wagon contains the Sunsword; they searched it and told him their suspicion. They did not obtain it. Rictavio distrusts them.
 
 ### HOOK-004 — Lycanthropy cure
-**Status:** OPEN  
-Three PCs contracted lycanthropy, including Hiro. Cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual. The 28-day deadline mentioned in one recap remains unverified.
+**Status:** ACTIVE  
+Three PCs contracted lycanthropy, including Hiro. Cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual. Father Oppen Heimer confirmed the 28-day deadline: the cure must be completed before the first turn or transformation becomes permanent. The last confirmed count is Day 4 of 28 as of 2026-10-23; do not advance without a confirmed in-game day count.
 
 ### HOOK-005 — Hiro's decision about Father Oppen Heimer
 **Status:** DORMANT  
@@ -36,7 +36,7 @@ Tarokka assigned Strahd's enemy to the Marionette card. Identity not established
 
 ### HOOK-008 — Mr. Clean and Set It and Forget It
 **Status:** OPEN  
-Both escaped the latest bandit fight. Future traps/encounters are possibilities, not canon until played.
+Both escaped the bandit fight and remain at large. Magic Bullet is dead; the October 23 summary's “Magic Mullet” wording was a misstatement about the escapee, not a continuity conflict. Future traps/encounters are possibilities, not canon until played.
 
 ### HOOK-009 — Bandit ledger victims
 **Status:** OPEN  
@@ -44,11 +44,11 @@ Ledger contains rough locations and evidence of thefts/killing. The party may us
 
 ### HOOK-010 — Vallaki leadership and relief
 **Status:** OPEN  
-Vallaki has a civic vacuum and hunger after the party's role in political collapse. The party may help, appoint someone, or leave; no choice has yet been played for the planned next session.
+Vallaki has a civic vacuum and hunger after the party's role in political collapse. The party has delivered food to the church cellar, and the Wachter estate transfer is complete with Father Lucien as proxy and official warehouse access. Longer-term relief and leadership decisions remain open.
 
 ### HOOK-011 — Wachterhaus remnants and consequences
 **Status:** OPEN  
-Fiona and household are dead, but property, records, marriages, and public consequences may remain. Verify what physically remains before presenting specific finds.
+The estate paperwork and transfer are complete; Father Lucien is the appointed proxy and the party has official access to the guarded warehouse holding the assets. Katie, Fiona's daughter, remains unaccounted for, and the party discussed rescinding her death certificate. Other public consequences may remain.
 
 ### HOOK-012 — Esmerelda and her master
 **Status:** DORMANT  
@@ -76,5 +76,5 @@ She may leave a message there if she has news and cannot find the party. This is
 
 ## Recently resolved / historical
 - St. Andral's bones quest — completed.
-- Bandit outpost encounter — ended; four leaders dead, two escaped. The wider bandit threat is not resolved.
+- Bandit outpost encounter — ended; four leaders dead, two escaped. Magic Bullet is among the dead; Mr. Clean and Set It and Forget It are the confirmed escapees.
 - Acquiring the Tome of Strahd — party acquired it in Wachterhaus before arrest.
