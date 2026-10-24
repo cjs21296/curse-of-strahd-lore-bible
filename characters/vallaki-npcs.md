@@ -7,12 +7,12 @@
 - Property and records may remain, but specific documents or surviving assets must be verified before being treated as present.
 
 ## Baron Vallakovich
-**Status:** Needs verification. His political authority and public image collapsed; he withdrew from public life.
+**Status:** Alive; emotionally despondent and withdrawn from public life. The party met with him on 2026-10-23 to formalize the Wachter estate paperwork.
 - Catchphrase: "All will be well!"
 - Festival liquor was named "All Will Be Well."
 - Party destroyed the festival grounds and guillotine intended for them.
 - He has not said "All will be well" since the appearance of peace broke.
-- Do not assume he is dead unless a session confirms it.
+- He has not repeated “All will be well” since his public image of peace broke.
 
 ## Izek Strazni
 **Status:** Needs verification.
@@ -25,4 +25,4 @@
 - Guards largely abandoned posts; current staffing is unknown.
 - Residents are hungry and uncertain.
 - A villager threw a brick at the party; the Monk caught it. It became "Mortar," +1 to hit and +1 damage as an improvised ranged weapon.
-- The party considered transferring Wachter resources to Father Lucien/community relief; formal transfer is uncertain.
+- The party completed formal paperwork appointing Father Lucien as proxy for the Wachter estate assets and received official access to the guarded warehouse. Longer-term relief and leadership remain unresolved.
