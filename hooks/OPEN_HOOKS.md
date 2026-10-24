@@ -40,7 +40,7 @@ Both escaped the bandit fight and remain at large. Magic Bullet is dead; the Oct
 
 ### HOOK-009 — Bandit ledger victims
 **Status:** OPEN  
-Ledger contains rough locations and evidence of thefts/killing. The party may use it to identify victims or return stolen property.
+Ledger contains rough locations and evidence of thefts/killing. The party may use it to identify victims or return stolen property. At the ambush site, Miranda also said her husband and several townsmen traveling toward town were never seen again; their fates are not recorded.
 
 ### HOOK-010 — Vallaki leadership and relief
 **Status:** OPEN  
@@ -73,6 +73,10 @@ Yoruba saw a vision after interacting with a Strahd-Eye fish but withheld detail
 ### HOOK-017 — Esmerelda's message at Khazan's Tower
 **Status:** DORMANT  
 She may leave a message there if she has news and cannot find the party. This is a contingency, not proof a message is already there.
+
+### HOOK-018 — Unidentified female scent/trail at the bandit ambush
+**Status:** UNVERIFIED
+In the 2026-10-02 transcript, the party followed a recent female scent after the woman's footprints disappeared near a tree. A character found what may have been rope abrasion on upper branches; the party wondered if she had been caught in a net and lifted/carried. Her identity and fate are unknown, and the 2026-10-16 transcript does not record a rescue or resolution. Confirm whether this was a distinct person, a captive, or a clue resolved off-transcript before treating it as a live missing-person plot.
 
 ## Recently resolved / historical
 - St. Andral's bones quest — completed.
