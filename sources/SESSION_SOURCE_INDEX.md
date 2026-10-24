@@ -25,6 +25,10 @@ Keep links to original Granola recordings even when summaries change. The date a
 - **Session record:** [Dated session record](../sessions/session-2026-09-24-campaign-recap.md)
 - **Status:** Summary archived; detailed event timestamps remain unverified.
 
+### 4. Burgomeister meeting recap
+- **Recording date:** 2026-10-23, 6:30 PM CDT
+- **Granola recording / summary / transcript page:** https://notes.granola.ai/d/c987906b-1299-4757-a142-1c3f38183c9e
+
 ## Event timestamp verification queue
 Add verified in-recording timestamps to the appropriate session record for:
 - St. Andral's bones quest and coffin-maker shop fire.
