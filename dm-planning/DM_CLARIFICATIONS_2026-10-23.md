@@ -99,8 +99,11 @@ The party must decide how to combine them. Hiro is technically a priest, but the
 - The recovered loot is being given to charity. The exact supply numbers matter little; pay Miranda 10 gp and donate the rest.
 - The silver necklace is just a necklace, nothing special.
 - Mr. Clean was heavily disrupted by a bard psychic spell that forced him to flee until the end of his turn; he escaped.
-- The jack-in-the-box was a table joke. For continuity, assume the party plans to give it to the Burgomaster or set it outside the manor, but do not treat delivery as completed.
+- The party did leave the noose and jack-in-the-box for the burgomaster. This was completed, not merely planned; this clarification supersedes any earlier uncertainty about delivery.
 - The bandit ledger was taken but has not been investigated beyond the session discussion.
+- Milavoy sent a letter to Khazan's Tower when he did not hear back from the burgomaster. It is waiting there for the party's next visit, despite the later successful estate paperwork. The letter's contents are unknown.
+- Fezzik has a healing spell and is a magical construct of sorts. At 0 HP, he disappears similarly to a familiar and Naga can resummon him. There is no health-redirection mechanic. Do not invent spell details or numerical parameters.
+- *Fly* and *Speak with Dead* are confirmed as the two pages Jarbes unlocked from the spellbook's Apprentice restriction.
 - The infomercial bandits were a standalone group with no greater boss. The remaining two leaders might seek to join other groups later; this is a possible development, not a fact.
 
 ## 11. Continuity style
