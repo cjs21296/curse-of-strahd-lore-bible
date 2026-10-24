@@ -10,13 +10,16 @@
 | Noctyra | Bard — College of Glamour | Dhampir | Holly | 5 | Yes |
 | Nyxthryn Vel | Monk — Way of the Kensei | Dark Elf | Cameron | 5 | No |
 
-All five characters have just reached level 5.
+All five characters are level 5.
 
 ## Relationships and DM-only information
 - Hiro and Naga are very close cousins from the same area and deeply bonded in the holy order of Lathander. Hiro is the Sword; Naga is the Shield.
 - DM-only secret: Noctyra has a hidden relationship to Strahd and is one of his progeny in some sense. Only Noctyra and Strahd know this currently. Keep this out of player-facing notes unless revealed in play.
+- DM-only identity secret: **Noctyra is a cover name; her true name is Seraphina.** Only Seraphina/Noctyra and Strahd know this. No other party members or NPCs know her true name unless this is revealed in play.
 
-## Known equipment (incomplete)
+## Known equipment and companions (incomplete)
+- Naga's celestial warhorse is named **Fezzik**, after Fezzik, the character portrayed by Andre the Giant in *The Princess Bride*. Naga chose the name because of the horse's massive size; “Super Majestic Andre the Giant” is a humorous aside, not a separate identity.
+- Confirmed Fezzik mechanics: bonus-action healing; if Naga drops to 0 HP, Fezzik stands over her body; telepathic bond; Intelligence 6. Healing amount, range, duration, and other statistics are not documented here and must not be inferred.
 - Naga: George Foreman's cast-iron shield; current ruling is +3 AC, once-per-day shield bash for 1d6 fire damage, and food cooked on it is perfect, non-stick, and self-cleaning. This supersedes the original +1 loot note.
 - Jarbes: pitch-black femur believed connected to Khazan, plus the special blank spellbook.
 - Hiro: the cleric uses a holy-symbol censer as his weapon (exact item name/mechanics beyond this description not yet documented).
@@ -26,33 +29,39 @@ All five characters have just reached level 5.
 
 ## Current group state
 - Party level: 5.
-- Last known location: resting at an abandoned bandit outpost; next planned move is Miranda's farm and Vallaki.
-- Recent objective: hunted bandits who attacked Miranda Rites' livelihood and recovered stolen supplies.
-- The next visit to Miranda and supply delivery are planned, not completed.
+- Current location: Vallaki, after the bandit aftermath and supply delivery.
+- Miranda Rites was paid 10 gp and her cart was returned.
+- Recovered food and supplies were delivered to the Vallaki church cellar; Father Lucien estimates about two weeks at two meals per day.
+- Wachter estate transfer paperwork is complete. Father Lucien is proxy, and the party has official access to the guarded warehouse holding the assets.
+- Recent objective: hunting bandits who attacked Miranda Rites' livelihood; Magic Bullet is dead, and Mr. Clean and Set It and Forget It are the confirmed escapees.
+- Yoruba's acorn ritual had one day remaining at the last report.
+- Katie, Fiona's daughter, is unaccounted for.
+- Hiro's *Create Food and Water* sermon casting is planned, not confirmed.
 
 ## Known character arcs
 ### Hiro — Light / corruption
 - Connected to the Morninglord and Father Oppen Heimer.
-- Heimer warned: "You carry a dangerous light. Never let it become something others fear more than the darkness."
+- Heimer warned: “You carry a dangerous light. Never let it become something others fear more than the darkness.”
 - Hiro said he needed to pray on whether Heimer deserved to die. Do not force an immediate decision.
 - DM concept: a god might shun Hiro for misusing his light and cast him away, with nuclear-catastrophe undertones. Corruption should be a choice he can resist, not an arbitrary punishment.
 
 ### Naga — Shield / protection
 - Stopped Hiro from harming Father Oppen Heimer.
-- Heimer warned: "Never mistake standing alone for standing strong." / "A shield protects because someone stands behind it." / "The day you forget who you're protecting is the day it becomes nothing more than another wall."
+- Heimer warned: “Never mistake standing alone for standing strong.” / “A shield protects because someone stands behind it.” / “The day you forget who you're protecting is the day it becomes nothing more than another wall.”
 - Thematic danger: self-erasure and martyrdom in the name of protecting others.
 
 ### Jarbes — wizard / Khazan connection
 - Carries a pitch-black femur from Death House, believed connected to Khazan's lost leg.
 - A special blank spellbook with gold glyphs is in play.
+- **Known spells added from the 2026-10-23 session summary:** *Fireball*, *Haste*, *Counterspell*, *Fly*, and *Speak with Dead*.
 
 ## Persistent party knowledge and obligations
 - Tarokka reading: Traitor — Tome of Strahd; Missionary — Holy Symbol of Ravenkind; Illusionist — Sunsword; Marionette — Strahd's enemy; Mists — Strahd.
 - Party believes Rictavio's wagon contains the Sunsword.
-- Party was told the lycanthropy cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer confirmed the cure must be completed before the first turn or the transformation becomes permanent. The active countdown is Day 4 of 28 as of 2026-10-23.
+- Party was told the lycanthropy cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer confirmed the cure must be completed before the first turn or the transformation becomes permanent. The active countdown is Day 4 of 28 as last confirmed on 2026-10-23.
 - Party has a deal with Yoruba involving fruit of the tree.
 - Party said Miranda should be reimbursed as Vallaki recovers.
-- Unresolved: Rictavio, Yoruba's ritual, Father Oppen Heimer, and escaped bandit leaders.
+- Unresolved: Rictavio, Yoruba's ritual completion, Father Oppen Heimer, and escaped bandit leaders.
 
 ## Notable items
 - Mortar is a brick upgraded to +1 to hit and +1 damage as an improvised ranged weapon.
