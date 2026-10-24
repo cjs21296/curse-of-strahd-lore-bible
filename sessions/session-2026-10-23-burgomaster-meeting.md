@@ -31,13 +31,16 @@
 - The burgomaster's personal order had held the marriage certificates.
 - The burgomaster signed the paperwork with his wax seal, and a notary processed three documents.
 - **All estate paperwork and transfer steps are complete.** Father Lucien was appointed proxy, and the party has official access to the guarded warehouse holding the estate assets.
-- The transcript around 9:09–9:10 PM sounds like the party left a noose and the jack-in-the-box with a note saying they had taken care of the bandits. However, the DM clarification file says delivery was only a presumed plan, not a completed event. Preserve this as a source conflict until the DM confirms what actually happened.
+- The party left the noose and jack-in-the-box for the burgomaster. This was a completed prank, not merely a plan.
 - Katie, Fiona's daughter, remains unaccounted for. The party discussed rescinding her death certificate; she may still be alive somewhere in Vallaki.
 
 ### Fezzik
 - Naga's celestial warhorse is named **Fezzik**, after Fezzik, the character portrayed by Andre the Giant in *The Princess Bride*. Naga chose the name because of the horse's massive size.
-- Confirmed mechanics: Fezzik can heal as a bonus action; if Naga drops to 0 HP, Fezzik stands over her body; Fezzik and Naga have a telepathic bond; Fezzik has Intelligence 6.
-- Healing amount, range, duration, and other statistics are not specified in the available summary. Do not invent them.
+- Confirmed mechanics: Fezzik has a healing spell and can heal as a bonus action; if Naga drops to 0 HP, he stands over and protects her; Fezzik and Naga have a telepathic bond; Fezzik has Intelligence 6. He is a magical construct of sorts; at 0 HP, he disappears similarly to a familiar and Naga can resummon him. There is no health-redirection mechanic.
+- Spell details, healing amount, range, duration, and other statistics are not specified. Do not invent them.
+
+### DM clarification — follow-up hooks and mechanics
+- Milavoy sent a letter to Khazan's Tower after he did not hear back from the burgomaster. It is already waiting at the tower for the party's next visit, despite the party later completing the estate paperwork. The contents are unknown.
 
 ### Jarbes's spells
 Add these five spells to Jarbes's known spell list:
