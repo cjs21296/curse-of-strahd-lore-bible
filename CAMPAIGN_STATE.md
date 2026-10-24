@@ -1,6 +1,6 @@
 # Current Campaign State
 
-**Snapshot status:** Updated through the 2026-10-23 session. The latest recorded session is the burgomaster meeting and return to Vallaki. Granola summaries are available, but detailed event timestamps have not been independently audited against the full transcript.
+**Snapshot status:** Updated through the 2026-10-23 session. Full transcripts for all four recorded sessions (2026-09-24 through 2026-10-23) are now archived under `transcripts/`. Selected details have been cross-checked; the full historical hook list and all event timestamps have not been exhaustively audited.
 
 ## Immediate position
 - The party has returned to Vallaki after raiding the infomercial-themed bandit camp and resolving Miranda Rites' grain/cart arrangement.
@@ -16,7 +16,7 @@
 - **At large:** Mr. Clean and Set It and Forget It.
 - Magic Bullet's death is confirmed. The October 23 summary's “Magic Mullet” wording was a misstatement about the escapee, not a reversal of Magic Bullet's death.
 - Set escaped using magic after leaving traps along the route; the party triggered some.
-- The party recovered supplies estimated at **96 gp** total, including grain, food, household goods, clothing, tools, metalware, and 6 gp.
+- The party recovered supplies estimated at **96–97 gp** total, including grain, food, household goods, clothing, tools, metalware, and 6 gp. The transcript specifies eight sacks of wheat (two split open, six intact), four sacks of barley, and two sacks of dried beans.
 - Miranda was paid 10 gp and her cart returned. Her husband's remains had already been buried; Miranda shed a tear when told the bandits had been dealt with.
 - A ledger documents bandit crimes, victims, thefts, killings, rough locations, and disturbing margin notes. The party has not yet investigated it in depth.
 
@@ -27,7 +27,7 @@
 - Food and recovered supplies have been delivered to the church cellar. Father Lucien estimates the food will last about two weeks at two meals per day.
 - The party completed all paperwork and transfer steps for the Wachter estate. Father Lucien was appointed proxy, and the party has official access to the guarded warehouse holding the estate's assets.
 - Katie, Fiona's daughter, remains unaccounted for. The party discussed rescinding her death certificate; she may still be alive somewhere in Vallaki.
-- Yoruba previously created a huge temporary food supply at a long-term cost to the land. He is now completing the same acorn ritual described in the DM clarification addendum; there is no second ritual.
+- Yoruba's **single acorn ritual** is the source of the expected crop-growth effect: roughly two years' harvest within the affected farmland over seven days, followed by about ten years of overburdened/unproductive land. One day remained at the latest report; do not treat the crop effect as a separate completed ritual.
 
 ## Major unresolved arcs
 - **Sunsword:** Tarokka assigned it to the Illusionist. The party believes Rictavio's carnival wagon contains it, searched the wagon, and told Rictavio their suspicion. They did not acquire it. Rictavio distrusts them.
@@ -48,10 +48,10 @@
 5. The party may use the bandit ledger to identify victims or return stolen property.
 
 ## Evidence gaps
-- The October 23 Granola summary is available; detailed event timestamps have not been verified against the full transcript.
-- The September 24 summary and October 2 note differ on the marriage-certificate message status. The October 16 summary and later retelling disagree about who took 54 damage in one turn.
-- Exact timestamps for Billy's death, Magic Bullet's death, Set's escape, the loot ledger, and the jack-in-the-box are not verified here.
-- The full historical session sequence and every unused hook have not yet been exhaustively reconstructed.
+- Full transcripts for all four recordings are available and selected details have been reconciled, but the full historical hook list has not been exhaustively reconstructed.
+- The 2026-10-02 transcript contains an unexplained female scent/trail that disappears at a tree and mentions other townsmen who were never seen again; neither thread has a recorded resolution.
+- The 2026-09-24 and 2026-10-02 transcripts describe a planned message to Khazan's Tower; no transcript confirms whether Milavoy sent it.
+- The 2026-10-23 transcript suggests the noose and jack-in-the-box may have been left for the burgomaster, while the DM clarification says delivery was only planned. Preserve this conflict until clarified.
 - See [Continuity gaps](CONTINUITY_GAPS.md) for the active verification list.
 
 ## DM clarification addendum (2026-10-23)
