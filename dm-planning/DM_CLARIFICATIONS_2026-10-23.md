@@ -6,7 +6,7 @@
 - Every session since the DM began recording has a recording; no sessions have been played without a recording during that period.
 - Use the timestamp attached to each Granola recording as the session date.
 - If an event cannot be confidently placed within a specific recording, ask the DM rather than guessing.
-- The repository currently indexes only the latest known recording, "Loot haul and camp setup" (2026-10-16). The other two recording titles/URLs still need to be added to the source index.
+- The four recorded sessions dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23 now have full transcripts archived in `transcripts/` and are listed in the [session source index](../sources/SESSION_SOURCE_INDEX.md). Some event timestamps and historical hooks remain unaudited.
 
 ## 3. Campaign route and historical overview
 - The campaign began with Death House. This was the DM's first-ever session. Gag tweaks included ghosts or memories appearing whenever characters sat in a chair.
@@ -17,7 +17,7 @@
 - No player character has died or been resurrected. The Abbot did resurrect the burgomaster's son in Krezk.
 - No other completed side quests of immediate note are recalled beyond those recorded elsewhere.
 
-## 4. Current locations and political state
+## 4. Pre-session location and political state (historical snapshot, superseded by the October 23 session)
 - The party is in the bandit sorting area / abandoned outpost, resting for the morning.
 - Miranda Rites is the next immediate stop, then Vallaki.
 - Yoruba is close at hand near the center of the tenant farms, likely near Miranda's home, because he must plant the acorn there. His exact location has not been explicitly described.
