@@ -78,6 +78,10 @@ She may leave a message there if she has news and cannot find the party. This is
 **Status:** UNVERIFIED
 In the 2026-10-02 transcript, the party followed a recent female scent after the woman's footprints disappeared near a tree. A character found what may have been rope abrasion on upper branches; the party wondered if she had been caught in a net and lifted/carried. Her identity and fate are unknown, and the 2026-10-16 transcript does not record a rescue or resolution. Confirm whether this was a distinct person, a captive, or a clue resolved off-transcript before treating it as a live missing-person plot.
 
+### HOOK-019 — Milavoy's letter at Khazan's Tower
+**Status:** ACTIVE
+Milavoy sent a letter to Khazan's Tower after he did not hear back from the burgomaster, before the party later returned and successfully completed the estate paperwork. The letter is already waiting at the tower for the party's next visit. The world continued while the party was away. The letter's contents are not established; do not invent them before the party finds it.
+
 ## Recently resolved / historical
 - St. Andral's bones quest — completed.
 - Bandit outpost encounter — ended; four leaders dead, two escaped. Magic Bullet is among the dead; Mr. Clean and Set It and Forget It are the confirmed escapees.
