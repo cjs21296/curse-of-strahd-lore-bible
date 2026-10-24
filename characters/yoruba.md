@@ -13,9 +13,9 @@
 - No fixed explanation for the lantern or its giver has been established.
 
 ## The acorn ritual
-There is **one ritual**, not two. Yoruba's original ritual takes two days to plant the magic acorn and infuse it with magic. It grows first into a sapling, then a mature tree; once mature, it channels Yoruba's magic into the surrounding land, greatly increasing the speed of growth and yield. At the latest known point, **one day remained** before completion.
+There is **one ritual, not two**. Yoruba's ritual takes two days to plant the magic acorn and infuse it with magic. It grows first into a sapling, then a mature tree; once mature, it channels Yoruba's magic into nearby farmland. The expected effect is roughly 100 times normal growth for seven days—about two years' harvest in the affected area—followed by land becoming overburdened/unproductive for about ten years.
 
-Separately, Yoruba previously used instinctive magic to create a huge temporary food supply in Vallaki—roughly two years' harvest in seven days, with the land rendered unusable for about ten years as the cost. Do not confuse that completed food-growing effect with the still-pending acorn ritual.
+The crop-growth effect and long-term soil cost described in the September 24 transcript are part of this same acorn ritual, not a separate earlier food-growing ritual. At the latest confirmed point on October 23, **one day remained** before completion. No transcript confirms that the ritual has completed.
 
 ## Deal with the party
 - The party's lycanthropy cure involves a purified heart of a great tree.
