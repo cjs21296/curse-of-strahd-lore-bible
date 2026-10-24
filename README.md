@@ -1,6 +1,6 @@
 # Curse of Strahd — Lore Bible
 
-A private, version-controlled campaign reference for the DM. This repository separates what happened at the table from what is planned, brainstormed, or still uncertain.
+A DM-focused, version-controlled campaign reference. This repository separates what happened at the table from what is planned, brainstormed, or still uncertain.
 
 ## Start here
 - [Current campaign state](CAMPAIGN_STATE.md) — authoritative snapshot of the latest known state.
