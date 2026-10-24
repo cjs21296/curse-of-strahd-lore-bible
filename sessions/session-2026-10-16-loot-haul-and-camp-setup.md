@@ -2,7 +2,7 @@
 
 - **Recording date:** 2026-10-16, 6:33 PM CDT
 - **Source:** [Granola note](https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc)
-- **Evidence status:** Summary-derived. Detailed in-session timestamps have not been verified.
+- **Evidence status:** Full transcript archived and reviewed for key encounter and loot details. Embedded clock markers are approximate; not every event timestamp has been audited.
 - **Party level after session:** 5
 
 ## Encounter outcome
@@ -17,7 +17,7 @@
 
 ## Loot
 Approximate recovered value: 96 gp.
-- Six sacks of wheat, four of barley, and two of dried beans (itemization provisional).
+- Eight sacks of wheat total: six intact in the cart and two split open/spilled nearby; four sacks of barley; two sacks of dried beans.
 - Smoked meat, hard cheese, pickled vegetables, cooking oil.
 - Wool blankets, linen, socks, iron pots, clay jugs, utensils, and a hand-crank coffee grinder.
 - Farm tools and household supplies, including sickles, an axe, shovels, gloves, whetstones, soap, candles, thread, lamp oil, needles, buttons, and buckles.
@@ -42,6 +42,6 @@ Approximate recovered value: 96 gp.
 - The current campaign snapshot confirms the party remains at the outpost at the last known point, resting for the morning.
 
 ## Verification queue
-- The summary says 54 damage was dealt to Mr. Clean in a prior single turn; another retelling attributes 54 damage to Billy Mays. Keep the exact attribution unresolved.
-- Verify exact grain inventory if it becomes important.
-- Add event timestamps only after checking the transcript.
+- The transcript ties the 54-damage-in-one-turn remark to Billy Mays's encounter: it follows his death scene and the player's “mace lipstick case” remark. Do not attribute that damage to Mr. Clean.
+- The wheat/barley/bean counts above are transcript-confirmed; the total recovered value remains approximate (the transcript mentions roughly 96 and 97 gp).
+- Some event timestamps are now indexed, but not every combat action has been assigned an exact timestamp.
