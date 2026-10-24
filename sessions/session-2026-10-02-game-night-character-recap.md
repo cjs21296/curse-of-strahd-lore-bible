@@ -2,7 +2,7 @@
 
 - **Recording date:** 2026-10-02, 6:03 PM CDT
 - **Source:** [Granola note](https://notes.granola.ai/d/57cf66b4-fba7-459d-a177-7dc47544ca25)
-- **Evidence status:** Summary-derived. The recording ended mid-combat; in-session timestamps are unverified.
+- **Evidence status:** Full transcript archived and reviewed. The recording ended mid-combat; embedded clock markers are approximate.
 
 ## Recap and tracking
 - The party agreed to help Miranda find the bandits who killed her husband.
@@ -16,6 +16,10 @@
 - Noctyra's psychic effect forced Mr. Clean to flee temporarily; he was alive when the session paused.
 - The session ended mid-combat. Billy Mays, Set It and Forget It, the ranger, and possibly one or two others remained.
 - Naga briefly flew using Draconic Flight; the DM allowed this as a one-time rule-of-cool exception before the normal level requirement.
+
+## Unresolved tracking clues from the transcript
+- At the ambush site, Miranda said her husband and several townsmen traveling toward town were never seen again. The other townsmen's fates are not recorded.
+- The party followed a recent female scent after the woman's footprints disappeared near a tree. A character found what might have been rope abrasion on upper branches, and the party speculated she may have been caught in a net and lifted/carried. Her identity and fate are unknown; the October 16 transcript does not record a rescue or resolution. Do not assume this was Miranda or a confirmed captive without DM clarification.
 
 ## Next steps noted
 - Resume combat.
