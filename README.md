@@ -15,8 +15,9 @@ A private, version-controlled campaign reference for the DM. This repository sep
 - [Locations index](locations/README.md) — places with established campaign details.
 - [Items and mechanics](items-and-mechanics/README.md) — magic items, curses, and homebrew rules.
 - [DM planning](dm-planning/README.md) — next-session plan and non-canon brainstorming.
-- [Session source index](sources/SESSION_SOURCE_INDEX.md) — three indexed Granola recordings, source links, and timestamp verification queue.
-- [Latest session record](sessions/session-2026-10-16-loot-haul-and-camp-setup.md) — most recent recorded session.
+- [Session source index](sources/SESSION_SOURCE_INDEX.md) — four recorded sessions, source links, transcript links, and timestamp verification queue.
+- [Latest session record](sessions/session-2026-10-23-burgomaster-meeting.md) — most recent recorded session.
+- [Full transcripts](transcripts/) — raw transcripts for all four recorded sessions.
 - [Continuity gaps](CONTINUITY_GAPS.md) — unresolved source conflicts and unknowns that may affect play.
 - [Session template](templates/SESSION_TEMPLATE.md), [NPC template](templates/NPC_TEMPLATE.md), and [hook template](templates/HOOK_TEMPLATE.md).
 - [Archived sessions](sessions/) — dated session summaries linked to their Granola sources.
@@ -31,4 +32,4 @@ A private, version-controlled campaign reference for the DM. This repository sep
 ## Golden rule
 A plan is not canon. A rumor is not truth. What a player knows is not necessarily what the character knows. If uncertain, preserve the uncertainty and ask the DM.
 
-This is an evolving record. The three Granola notes currently indexed are summaries, not proof that all historical details have been transcript-verified. The connected search reported a 30-day history limit. Use the source index and DM clarification file to track unresolved conflicts; never treat a plan as a completed event.
+This is an evolving record. Full transcripts for the four recorded sessions dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23 are archived in `transcripts/`. Their summaries remain useful navigation aids, but not every historical hook or event timestamp has been exhaustively audited. Use the source index and DM clarification file to track unresolved conflicts; never treat a plan as a completed event.
