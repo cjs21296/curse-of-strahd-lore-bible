@@ -47,6 +47,7 @@ All five characters are level 5.
 
 ### Naga — Shield / protection
 - Stopped Hiro from harming Father Oppen Heimer.
+- **Lycanthropic senses, 2026-10-02:** The DM granted Naga +3 to checks requiring smell or hearing and +1 initiative while engaging with wolf instincts. Duration/persistence was not established; do not automatically treat these as permanent sheet bonuses.
 - Heimer warned: “Never mistake standing alone for standing strong.” / “A shield protects because someone stands behind it.” / “The day you forget who you're protecting is the day it becomes nothing more than another wall.”
 - Thematic danger: self-erasure and martyrdom in the name of protecting others.
 
