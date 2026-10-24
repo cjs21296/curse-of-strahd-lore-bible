@@ -1,6 +1,6 @@
-# Next Session Plan — Vallaki Supply Return and Downtime
+# Historical Session Plan — Vallaki Supply Return and Downtime
 
-**Status: PLANNING / NON-CANON.** These are intentions, not completed actions.
+**Status: SUPERSEDED by the played 2026-10-23 session.** This file is retained as planning history, not as the current next-session plan. See [the session record](../sessions/session-2026-10-23-burgomaster-meeting.md) for what actually happened.
 
 ## Starting point
 - Party is level 5.
