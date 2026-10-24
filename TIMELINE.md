@@ -1,6 +1,6 @@
 # Campaign Timeline
 
-**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Four Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23. Their summaries help anchor the recent chronology, but event-level timestamps remain unverified.
+**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Four Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23. The summaries help anchor the chronology. Some event timestamps have now been checked against embedded transcript clock markers, but most event-level timestamps remain approximate or unaudited.
 
 ## Campaign start and early Barovia
 - This was the DM's first-ever session. The campaign began with **Death House**, with small gag modifications such as ghosts or memories appearing whenever characters sat in chairs.
