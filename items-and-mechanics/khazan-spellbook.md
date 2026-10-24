@@ -10,8 +10,9 @@
 
 ## Blank spellbook
 - Esmerelda found a pristine, intricately made blank spellbook with gold glyphs, unlike the tower's other contents.
-- The book gave Jarbes **three spells**. Their names are currently forgotten and must remain a **GAP IN KNOWLEDGE** until the DM recovers or replaces them.
-- Do not silently substitute the earlier suggestions below for the three spells actually granted.
+- The book granted spells in earlier sessions, and their full list is still not completely reconstructed. The October 23 transcript records an **Apprentice restriction unlock** that exposed two more pages. *Fly* and *Speak with Dead* are named immediately before the unlock narration and likely relate to this book progression, but the transcript does not make the connection completely explicit; verify before assigning their source with certainty.
+- The DM also tentatively recalls an earlier spell as a reverse of *Burning Hands*, described as “cold touch or something.” Treat “Cold Touch” as an unconfirmed recollection, not a confirmed spell name.
+- Do not silently substitute the earlier suggestions below for spells actually granted.
 - Progression concept: the book remains blank until an authority opens it. Jarbes is the authority because the bone force-attuned him. Apprentice clearance can expose 1st- and 2nd-level spells and snarky Khazan notes; higher sections can remain blocked with messages such as "You lack authority" and "ACCESS REQUIRES SENIOR AUTHORIZATION." Lichdom research may be archived for later milestones.
 
 ## Previously suggested spells — not confirmed as granted
