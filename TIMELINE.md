@@ -1,6 +1,6 @@
 # Campaign Timeline
 
-**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Do not invent dates or assign individual events to a recording unless supported by that recording. Three Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, and 2026-10-16. Their summaries help anchor the recent chronology, but event-level timestamps remain unverified.
+**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Four Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23. Their summaries help anchor the recent chronology, but event-level timestamps remain unverified.
 
 ## Campaign start and early Barovia
 - This was the DM's first-ever session. The campaign began with **Death House**, with small gag modifications such as ghosts or memories appearing whenever characters sat in chairs.
@@ -11,7 +11,7 @@
 - The party completed the St. Andral's bones quest.
 - They killed the coffin maker and burned his shop; the ultimate fate of any vampire spawn that may have escaped is unconfirmed.
 - Guards arrested the party for arson; they escaped at night.
-- The Baron used forced cheerfulness, festivals, and the phrase "All will be well!" The festival liquor shared that name. The party destroyed the festival grounds and the guillotine intended for them.
+- The Baron used forced cheerfulness, festivals, and the phrase “All will be well!” The festival liquor shared that name. The party destroyed the festival grounds and the guillotine intended for them.
 - The party infiltrated Wachterhaus through Fiona's sons, manipulated/drank with them, and arranged surprise marriages involving two party women.
 - Fiona refused to reveal family secrets. The party accused her of crimes against Lathander, sentenced her to death, and killed her and household servants/imp.
 - The Baron arrived; the party lied about legal ties, were arrested, and later escaped.
@@ -22,25 +22,39 @@
 ## Krezk and the mountain routes
 - The party traveled to Krezk and visited the Abbey/monastery, encountering the Abbot and his fleshcrafted/cursed family, the Belviews. They left Ireena with the Abbot.
 - As a favor for allowing Ireena to stay, the Abbot resurrected the burgomaster's son. This is the only resurrection mentioned in the DM's current recollection; no player character has died or been resurrected.
-- The party met Strahd directly for the first time outside Krezk. Hiro attacked on sight; Strahd allowed him to strike several times, then snapped his fingers and cast one Sleep spell that put Hiro and Noctyra to sleep. He said the party was interesting enough to relieve his boredom and that he would watch and wait for their challenge. His parting warning was approximately: "I hope you'll be far more prepared next time we meet than you are now."
+- The party met Strahd directly for the first time outside Krezk. Hiro attacked on sight; Strahd allowed him to strike several times, then snapped his fingers and cast one Sleep spell that put Hiro and Noctyra to sleep. He said the party was interesting enough to relieve his boredom and that he would watch and wait for their challenge. His parting warning was approximately: “I hope you'll be far more prepared next time we meet than you are now.”
 - The party visited Khazan's Tower, left, and later returned to it. Jarbes has the pitch-black femur and special spellbook; Esmerelda found the blank book with gold glyphs.
 - The party traveled far north of the large lake, found the werewolf camp, then traveled south and curved back toward Vallaki.
 - Esmerelda left to look for her teacher Rictavio in the northern mountain ranges, likely while hunting a less powerful vampire clan. This is her probable current direction, not a precisely confirmed location.
 
-## Latest recorded session — bandit outpost
-- The latest indexed recording is "Loot haul and camp setup," dated 2026-10-16. See [the dated session record](sessions/session-2026-10-16-loot-haul-and-camp-setup.md) and [original Granola note](https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc). Earlier records: [Campaign recap and next steps (2026-09-24)](sessions/session-2026-09-24-campaign-recap.md) and [Game night character recap (2026-10-02)](sessions/session-2026-10-02-game-night-character-recap.md).
-- Four of six infomercial-themed bandit leaders are dead: George Foreman, Slap Chop, Billy Mays, and Magic Bullet. Mr. Clean and Set It and Forget It escaped.
+## Bandit outpost — 2026-10-16
+- See [the dated session record](sessions/session-2026-10-16-loot-haul-and-camp-setup.md) and [original Granola note](https://notes.granola.ai/d/2070b110-f3d7-4bc3-b39a-12b6e25a17cc). Earlier records: [Campaign recap and next steps (2026-09-24)](sessions/session-2026-09-24-campaign-recap.md) and [Game night character recap (2026-10-02)](sessions/session-2026-10-02-game-night-character-recap.md).
+- Four of six infomercial-themed bandit leaders died: George Foreman, Slap Chop, Billy Mays, and Magic Bullet. Mr. Clean and Set It and Forget It escaped.
 - The party recovered supplies and a ledger, then completed a long rest at the abandoned bandit outpost.
-- All five PCs reached level 5.
-- Current party location: bandit sorting area/outpost, resting for the morning.
+- All five PCs were level 5.
+- The party was at the bandit sorting area/outpost, resting for the morning.
 
-## Current intended route — PLANNING, NOT YET PLAYED
-1. Visit Miranda, pay her 10 gp, and return her grain.
-2. Bring the remaining recovered supplies to Vallaki for charity/community relief.
-3. Continue toward Yester Hill to seek the lycanthropy cure materials.
-4. Yoruba's acorn ritual has one day remaining at the current known point.
+## Latest recorded session — burgomaster meeting and return to Vallaki (2026-10-23)
+- See [the dated session record](sessions/session-2026-10-23-burgomaster-meeting.md) and [original Granola note](https://notes.granola.ai/d/c987906b-1299-4757-a142-1c3f38183c9e).
+- The party paid Miranda Rites 10 gp and returned her cart.
+- Food and recovered supplies were delivered to the Vallaki church cellar. Father Lucien estimates the food will cover two weeks at two meals per day.
+- Yoruba's acorn ritual had one day remaining. The party expects to return after it completes.
+- The party completed the Wachter estate paperwork and transfer, appointed Father Lucien as proxy, and received official access to the guarded warehouse holding the estate assets.
+- Katie, Fiona's daughter, remains unaccounted for; the party discussed rescinding her death certificate.
+- The party played pranks with a noose and jack-in-the-box in connection with the burgomaster meeting.
+- Crow wore a crocheted bow tie with a magical cleaning effect and laid an egg. No additional mechanics were established by these events.
+- Naga's celestial warhorse is named Fezzik. Confirmed details are recorded in [Party Reference](PARTY.md).
+- Jarbes's known spells include *Fireball*, *Haste*, *Counterspell*, *Fly*, and *Speak with Dead*.
+- Noctyra used *Hypnotic Pattern* for the first time, affecting five gate guards to avoid a fee.
+- Hiro plans to cast *Create Food and Water* during a Morninglord sermon near noon; the casting remains planned, not confirmed.
+- **Bandit name clarification:** Magic Bullet is dead, as established in the October 16 record. The October 23 summary's “Magic Mullet” wording was a misstatement about the escapee, not a change to Magic Bullet's status. Mr. Clean and Set It and Forget It remain the confirmed escapees.
+
+## Current position and next steps
+- Current party location: Vallaki.
+- Yoruba's ritual is expected to complete after one more day from the last reported point, assuming no new events alter the timeline.
+- The party may continue civic relief, consider Hiro's planned sermon, investigate Katie's whereabouts, and use the bandit ledger to identify victims. These are options/plans, not completed actions.
 
 ## Important boundaries
 - The Tome of Strahd has been acquired but has not been read or studied as far as the DM knows.
 - The party knows Rictavio is a false name, but does not know he is Rudolph van Richten.
-- The party has not yet actively visited other major locations beyond the route summarized above.
+- Do not treat planned actions as canon until confirmed in play.
