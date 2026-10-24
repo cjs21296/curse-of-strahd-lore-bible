@@ -18,6 +18,7 @@ Crow is an eldritch chicken that haunts/follows Hiro as a strange, unattuned fam
 - Most people seem socially unaware of Crow's presence.
 - Crow is strange and uncomfortable, not pitiable.
 - Crow is uncomfortable around Jim and behaves like a child tugging a parent away. This should not alienate Jim.
+- **2026-10-23 event:** Nyxthryn crocheted Crow an XP bow tie. Crow put it on himself and sat on the monk's shoulder. The tie has a magical cleaning effect akin to *Prestidigitation* and remains clean. Crow also laid an egg. Record these as events only; they do not establish any additional abilities, item properties, or soul mechanics.
 
 ## Tracking gaps
 - Approximate current soul count: around 13.
