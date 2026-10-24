@@ -8,7 +8,7 @@ A comedy-themed group inspired by infomercial brands/personas, but they fight as
 
 ### Billy Mays — DEAD
 - Charismatic bard/leader; buffs allies with "But Wait, There's More," commands allies, and can reroll misses (stat-block concept).
-- Died after coordinated attacks. Death quote was a variation of "Wait, there's no refunds." **Damage attribution unresolved:** the October 16 summary says Mr. Clean took 54 damage in a prior turn, while another retelling attributes 54 damage to Billy. Do not treat Billy's exact damage total as confirmed.
+- Died after coordinated attacks. His final words were “Wait, there's no refunds,” and the transcript places the 54-damage-in-one-turn remark in his encounter immediately after the death scene and a player's “mace lipstick case” remark. The transcript supports attributing that 54 damage to Billy Mays, not Mr. Clean.
 - Loot: studded leather, salesman's saber (rapier), light crossbow, 20 bolts, signet whistle that screams Billy's catchphrase when blown.
 
 ### George Foreman — DEAD
@@ -36,7 +36,7 @@ A comedy-themed group inspired by infomercial brands/personas, but they fight as
 
 ## Loot and outpost
 Approximate recovered value: 96 gp.
-- Six sacks wheat, four barley, two dried beans (itemization is provisional; transcript discussion also referenced eight grain bags).
+- Eight sacks of wheat total (two split open/spilled, six intact), four sacks of barley, and two sacks of dried beans, as stated in the October 16 transcript.
 - Smoked meat, hard cheese, pickled vegetables, cooking oil.
 - Wool blankets, linen, socks, iron pots, clay jugs, utensils.
 - Hand-crank coffee grinder; sickles, axe, shovels, leather gloves, whetstones; soap, candles, thread, lamp oil, needles, buttons, buckles.
