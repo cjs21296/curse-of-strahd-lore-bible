@@ -16,7 +16,7 @@
 - Four leaders are dead: George Foreman, Slap Chop, Billy Mays, and Magic Bullet. Mr. Clean and Set It and Forget It remain at large.
 
 ## Loot
-Approximate recovered value: 96 gp.
+Approximate recovered value: 96–97 gp.
 - Eight sacks of wheat total: six intact in the cart and two split open/spilled nearby; four sacks of barley; two sacks of dried beans.
 - Smoked meat, hard cheese, pickled vegetables, cooking oil.
 - Wool blankets, linen, socks, iron pots, clay jugs, utensils, and a hand-crank coffee grinder.
@@ -24,7 +24,7 @@ Approximate recovered value: 96 gp.
 - Hidden box: pewter tankards, silver-plated spoons, brass candlesticks, a tarnished silver mirror, and 6 gp.
 - A ledger records bandit crimes, victims, thefts, killings, rough locations, and a disturbing margin note.
 
-**Inventory caveat:** The summary includes a reference to eight grain bags elsewhere, so exact grain counts remain uncertain. The mirror description is from the detailed October 16 summary.
+**Inventory caveat:** The transcript confirms the wheat/barley/bean counts above. The overall recovered value remains approximate; the tarnished silver mirror is described in the session's loot discussion.
 
 ## Items and rulings
 - Billy Mays's signet whistle screams his catchphrase when blown.
@@ -35,11 +35,11 @@ Approximate recovered value: 96 gp.
 - The party took a long rest at the outpost. Bats were heard, but no encounter occurred.
 - All five characters reached level 5.
 
-## Plans, not completed events
-- Return to Miranda Rites, pay her 10 gp, and return her grain.
-- Deliver remaining supplies to Vallaki's church/community.
+## Plans at the end of this session (subsequently updated on 2026-10-23)
+- Return to Miranda Rites, pay her 10 gp, and return her grain (**completed on 2026-10-23**).
+- Deliver remaining supplies to Vallaki's church/community (**completed on 2026-10-23**).
 - The note suggests delivering the jack-in-the-box to the Burgomaster, but the delivery is not confirmed.
-- The current campaign snapshot confirms the party remains at the outpost at the last known point, resting for the morning.
+- At the close of this session, the party was at the outpost resting for the morning; the October 23 session record supersedes that location.
 
 ## Verification queue
 - The transcript ties the 54-damage-in-one-turn remark to Billy Mays's encounter: it follows his death scene and the player's “mace lipstick case” remark. Do not attribute that damage to Mr. Clean.
