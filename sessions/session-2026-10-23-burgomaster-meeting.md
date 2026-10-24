@@ -1,8 +1,8 @@
 # Session Record — Burgomaster Meeting and Return to Vallaki
 
 **Session date:** 2026-10-23  
-**Source:** [Granola recording / summary / transcript page](https://notes.granola.ai/d/c987906b-1299-4757-a142-1c3f38183c9e)  
-**Evidence status:** Based on the available session summary. Detailed event timestamps have not been independently verified against the full transcript.
+**Source:** [Granola recording / summary / transcript page](https://notes.granola.ai/d/c987906b-1299-4757-a142-1c3f38183c9e); [full transcript](../transcripts/10-23-full-transcript)  
+**Evidence status:** Full transcript archived and reviewed for selected details. Embedded clock markers are approximate; not every event timestamp or mechanic has been audited.
 
 ## Session outcomes
 
@@ -31,7 +31,7 @@
 - The burgomaster's personal order had held the marriage certificates.
 - The burgomaster signed the paperwork with his wax seal, and a notary processed three documents.
 - **All estate paperwork and transfer steps are complete.** Father Lucien was appointed proxy, and the party has official access to the guarded warehouse holding the estate assets.
-- The party used a decorative noose and a jack-in-the-box gag note reading “We already took care of these guys.”
+- The transcript around 9:09–9:10 PM sounds like the party left a noose and the jack-in-the-box with a note saying they had taken care of the bandits. However, the DM clarification file says delivery was only a presumed plan, not a completed event. Preserve this as a source conflict until the DM confirms what actually happened.
 - Katie, Fiona's daughter, remains unaccounted for. The party discussed rescinding her death certificate; she may still be alive somewhere in Vallaki.
 
 ### Fezzik
