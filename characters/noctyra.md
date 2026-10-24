@@ -3,6 +3,7 @@
 ## Character facts
 - Dhampir; College of Glamour Bard; player Holly; level 5.
 - Has lycanthropy.
+- **DM-only identity secret:** Noctyra is a cover name; her true name is **Seraphina**. Only Seraphina/Noctyra and Strahd know this. No other party members or NPCs know her true name unless it is revealed in play. Keep this secret out of player-facing material.
 
 ## DM-only: Hollow Vessel
 Noctyra is Strahd's daughter/progeny in the sense established by the DM. As a child, she made a deal with Strahd to leave Barovia, with her soul as the price. Strahd tore the soul apart and scattered its pieces; the pieces recycled into the world while she lived outside Barovia. Only Noctyra and Strahd currently know the progeny connection.
