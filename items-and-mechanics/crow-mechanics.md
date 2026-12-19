@@ -6,8 +6,8 @@ Crow is an eldritch chicken that haunts/follows Hiro as a strange, unattuned fam
 ## Soul eligibility and capacity
 - A target must die to qualify; living targets do not qualify.
 - Crow can hold an infinite number of souls.
-- The DM estimates Crow has consumed approximately 13 souls, but tracking has been inconsistent. Treat the count as approximate.
-- For every 10 souls consumed, Crow permanently increases one base ability score. Roll 1d6 to determine which ability score increases.
+- **Confirmed current count: 16 souls**, per Hiro's character sheet (reported 2026-12-18). This supersedes the previous approximate count of 13. Keep this as the running total and update it whenever the DM reports additional souls consumed.
+- At each 10-soul milestone, Crow permanently increases one base ability score. The 10-soul milestone has been reached; the next milestone is 20 souls (4 more souls from the current count). Roll 1d6 to determine which ability score increases.
 - The mapping from d6 result to ability score is not documented. Ask the DM before applying future increases; do not invent a mapping or retroactively guess past increases.
 
 ## Hidden zero-HP trigger
@@ -21,7 +21,7 @@ Crow is an eldritch chicken that haunts/follows Hiro as a strange, unattuned fam
 - **2026-10-23 event:** Nyxthryn crocheted Crow an XP bow tie. Crow put it on himself and sat on the monk's shoulder. The tie has a magical cleaning effect akin to *Prestidigitation* and remains clean. Crow also laid an egg. Record these as events only; they do not establish any additional abilities, item properties, or soul mechanics.
 
 ## Tracking gaps
-- Approximate current soul count: around 13.
+- Confirmed current soul count: 16 (per Hiro's character sheet, 2026-12-18); next stat-increase milestone: 20 souls.
 - The d6-to-ability-score mapping is unknown.
-- The precise wording and duration of stat increases are not recorded.
+- The d6-to-ability-score mapping remains unknown; do not assign a stat increase until the DM supplies the mapping.
 - Whether and how the Vrock transformation ends, and what happens to Crow afterward, remain unestablished.
