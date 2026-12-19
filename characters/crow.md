@@ -12,3 +12,7 @@
 
 ## Mechanics gaps
 Exact trigger, soul capacity, effects, and reveal schedule are not included here. Consult the dedicated mechanics conversation or ask the DM before inventing rules.
+
+## Soul count tracking
+- **Confirmed count: 16 souls** per Hiro's character sheet, reported 2026-12-18.
+- The dedicated mechanics page is the source of truth for thresholds and hidden mechanics; next stat-increase milestone is 20 souls.
