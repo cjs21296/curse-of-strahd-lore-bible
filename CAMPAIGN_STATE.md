@@ -39,7 +39,7 @@
 - **Milavoy's letter:** Milavoy sent a letter to Khazan's Tower when he did not hear back from the burgomaster. It is waiting there for the party's next visit, even though the party later completed the estate paperwork. Its contents are unknown.
 - **Strahd's enemy:** Tarokka card was the Marionette. Identity is not confirmed in available context. Rictavio is not the designated enemy.
 - **Escaped bandits:** Mr. Clean and Set It and Forget It remain at large. Magic Bullet is dead.
-- **Crow:** Eldritch chicken that can swallow souls; only dead targets qualify, capacity is infinite, and the approximate count is 13. Every 10 souls consumed permanently increases one base stat, selected by a d6; the stat mapping is unknown. Hidden trigger: when Hiro reaches 0 HP, Crow transforms into a Vrock and attacks nearby creatures, prioritizing enemies, allies, then innocents. The trigger has not occurred; see [Crow mechanics](items-and-mechanics/crow-mechanics.md).
+- **Crow:** Eldritch chicken that can swallow souls; only dead targets qualify, capacity is infinite, and the confirmed count is 16 souls per Hiro's character sheet (reported 2026-12-18); next stat-increase milestone is 20 souls. Every 10 souls consumed permanently increases one base stat, selected by a d6; the stat mapping is unknown. Hidden trigger: when Hiro reaches 0 HP, Crow transforms into a Vrock and attacks nearby creatures, prioritizing enemies, allies, then innocents. The trigger has not occurred; see [Crow mechanics](items-and-mechanics/crow-mechanics.md).
 
 ## Next session — planned, not canon
 1. Check whether Yoruba's ritual has completed; one day remained at the last report.
