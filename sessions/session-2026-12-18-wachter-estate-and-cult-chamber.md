@@ -1,6 +1,8 @@
 # Session Record — Wachter Estate Search and Hidden Cult Chamber
 
 **Session date:** 2026-12-18  
+**Granola recording:** [D&D — December 18, 2026](https://notes.granola.ai/d/not_0jx1ehclbsvmck?utm_source=mcp)  
+**Granola-generated summary:** [Archived summary and reconciliation notes](../sources/granola-summary-2026-12-18.md)  
 **Transcript source:** [Archived full transcript](../transcripts/12-18-full-transcript.txt)  
 **Transcript filename supplied by DM:** `D&D transcript.txt`  
 **Recording begins:** approximately 6:14 PM (transcript clock marker); later clock markers are approximate.  
