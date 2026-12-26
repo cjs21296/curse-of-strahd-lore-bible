@@ -3,8 +3,8 @@
 Use this file as a short index of unresolved details. It does not replace the relevant source file. Do not guess; when an item is resolved, update the canonical file and this register.
 
 ## Priority questions
-- **Current state:** The 2026-10-23 session is now recorded. The party is back in Vallaki; Miranda was paid 10 gp, her cart returned, and food/supplies delivered to the church cellar. Wachter estate transfer paperwork is complete, Father Lucien is proxy, and the party has official warehouse access. See [campaign state](CAMPAIGN_STATE.md).
-- **Cure countdown — confirmed, active:** Father Oppen Heimer confirmed the party must complete the cure before the first turn or the transformation becomes permanent. Current count is **Day 4 of 28 as last confirmed on 2026-10-23**. Do not advance the count without a confirmed in-game day count. See [lycanthropy cure](items-and-mechanics/lycanthropy-cure.md).
+- **Current state:** The 2026-12-18 session is now recorded. The party remains in Vallaki at the inn on the morning after a long rest and intends to leave for Yester Hill. Hiro cast *Create Food and Water* at the church. The party searched the Wachter warehouse and house, found Stella's restraints, and uncovered a hidden cult chamber. See [campaign state](CAMPAIGN_STATE.md) and the [December 18 session record](sessions/session-2026-12-18-wachter-estate-and-cult-chamber.md). See [campaign state](CAMPAIGN_STATE.md).
+- **Cure countdown — confirmed, active:** Father Oppen Heimer confirmed the party must complete the cure before the first turn or the transformation becomes permanent. Count was **Day 5 of 28 at the start of 2026-12-18** and **Day 6 of 28 on the following morning** after the party's long rest. See [lycanthropy cure](items-and-mechanics/lycanthropy-cure.md).
 - **Milavoy's letter — resolved by DM clarification:** Milavoy sent the letter to Khazan's Tower when he did not hear back from the burgomaster. The party later completed the estate paperwork, but the world continued in their absence; the letter is already waiting at the tower for their next visit. Its contents are not established.
 - **Bandit-trail mystery:** On October 2, the party followed a woman's scent after her footprints disappeared at a tree; a possible rope abrasion suggested she may have been lifted or carried. The October 16 transcript contains no recorded resolution. It is unknown whether this was a distinct person, a captive, or a clue resolved off-transcript.
 - **Other missing townsmen:** At the ambush site, Miranda said her husband and several townsmen traveling toward town were never seen again. Their fates are not recorded.
@@ -20,6 +20,11 @@ Use this file as a short index of unresolved details. It does not replace the re
 - **Burgomaster prank placement — resolved by DM clarification:** The party did leave the noose and jack-in-the-box for the burgomaster. This is a completed event, not merely a plan.
 - **Strahd-Eye fish:** The September 24 transcript says the fish was considered cursed and then eaten. No consequence is recorded; confirm only if this matters to future play.
 - Two of Noctyra's seven emotional aspects are not recorded.
+- **Wachter jewelry:** Amulet of the Watchful Knight and subtly glowing earrings were found 2026-12-18. Confirm exact owners and whether the earrings require attunement. The resonant necklace has no confirmed mechanical effect.
+- **Wachter diamond:** The 2026-12-18 transcript alternates between 300 gp and 500 gp for the diamond intended for *Revivify*. Verify the actual item value.
+- **Stella:** Earlier notes called Fiona's missing daughter Katie; the December 18 session corrected her name to Stella. Leather restraints/manacles were found beneath her worn mattress; her fate remains unknown.
+- **Cult chamber:** The party found a rotating-wall chamber beneath Wachterhaus. Jarbes's vision as Majesto showed four unidentified cultists waiting for a master before Fiona entered. The purpose and identities remain unknown.
+- **Vasili von Holtz letter:** A letter to Lady Lovina Wachter was found in the hidden chest. Its authenticity, date, and implications remain unknown.
 - Nyxthryn's reading curse has no finalized origin or exact mechanics.
 - The Marionette card's identity remains unknown.
 - Yoruba's lantern giver and withheld vision remain unknown.
