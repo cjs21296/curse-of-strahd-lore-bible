@@ -5,7 +5,7 @@
 ## George Foreman's cast-iron shield
 - **Current holder:** Naga Saki.
 - **Current table ruling:** The shield provides **+3 AC** (the shield's AC bonus was upgraded from +2 to +3).
-- Once per day, a shield bash deals 1d6 fire damage.
+- **Once per short rest**, a shield bash adds 1d6 fire damage (current table ruling from 2026-12-18). The DM discussed possibly changing this to uses equal to proficiency bonus per long rest, but did not finalize that alternative.
 - Food cooked on it tastes perfect; it is non-stick and self-cleaning.
 - The original bandit loot note called it a +1 cast-iron shield; the DM has clarified that the current +3 AC ruling is correct.
 
@@ -46,3 +46,43 @@
 - No other party-owned magic items came to mind in the DM's inventory review.
 - The recovered bandit supplies are being given to charity; exact totals matter less than paying Miranda 10 gp and donating the rest.
 - The campaign uses the **2024 ruleset** as its base. Character species/races and backgrounds may be selected from either 2014 or 2024 options.
+
+
+## Wachter estate finds — 2026-12-18
+
+### Amulet of the Watchful Knight
+- Found in the Wachter estate jewelry.
+- While conscious, the wearer cannot be surprised.
+- The wearer has advantage on initiative rolls when entering combat.
+- Requires attunement.
+- The DM clarified that the amulet prevents surprise attacks outside combat; normal rogue/sneak-attack rules still apply. It does not protect the wearer while asleep or unconscious.
+- Final owner not confirmed in the transcript.
+
+### Subtly glowing earrings
+- A matched set found in the Wachter jewelry.
+- The wearer can gain advantage on Charisma-based rolls a number of times equal to proficiency bonus per long rest.
+- The DM clarified this applies to Charisma-based rolls, including checks and saves. It does not double the Charisma score.
+- Owner and attunement requirement need character-sheet confirmation.
+
+### Resonant necklace
+- A necklace in the jewelry cabinet gave its finder a feeling of magical resonance.
+- The DM joked about calling it the “Necklace of Wall Walking,” but no distinct mechanical effect was established. The finder already has a wall-climbing ability.
+- The DM also joked about a future curse, but no curse or trigger was applied. Do not treat this as a confirmed cursed item or functioning Spider Climb item.
+
+### Grimoire of Forgotten Whispers
+- **Found by:** Jarbes.
+- **Rarity:** Uncommon.
+- A disturbing tome with a cover made from human skin, written in Abyssal. Its spine bears unfamiliar runes that glow green when touched and reform into readable text when *Comprehend Languages* is cast.
+- Contains *False Life*, *Ray of Sickness*, and *Gentle Repose*.
+- Once per long rest, the tome allows *False Life* to be cast at 2nd level without expending a spell slot.
+- The three spells are confirmed as contents of the tome; whether Jarbes has copied them into his regular spellbook is not established.
+
+### Healing potions and other supplies
+- Six green/uncommon healing potions, described as healing 4d4+4 each.
+- One blue/rare healing potion, described as healing 8d4+8.
+- Fifteen clean vials and approximately five other containers suitable for repurposing were found.
+- The party also selected/discussed general kits and adventuring supplies; exact final inventory should be reconciled with character sheets.
+
+### Diamond
+- One diamond was found in a hollow pocket at the bottom of the jewelry storage.
+- Its value is disputed in the transcript: 300 gp in one correction, 500 gp in other references. Verify the character sheet or DM notes before adjudicating *Revivify*.
