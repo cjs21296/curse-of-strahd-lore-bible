@@ -20,7 +20,7 @@ Party believes Rictavio's wagon contains the Sunsword; they searched it and told
 
 ### HOOK-004 — Lycanthropy cure
 **Status:** ACTIVE  
-Three PCs contracted lycanthropy, including Hiro. Cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual. Father Oppen Heimer confirmed the 28-day deadline: the cure must be completed before the first turn or transformation becomes permanent. The last confirmed count is Day 4 of 28 as of 2026-10-23; do not advance without a confirmed in-game day count.
+Three PCs contracted lycanthropy, including Hiro. Cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer pointed to Yester Hill; Yoruba believes druidic archives there may contain a purification ritual. Father Oppen Heimer confirmed the 28-day deadline: the cure must be completed before the first turn or transformation becomes permanent. The count was Day 5 at the start of the 2026-12-18 session and Day 6 on the following morning after the party's long rest.
 
 ### HOOK-005 — Hiro's decision about Father Oppen Heimer
 **Status:** DORMANT  
