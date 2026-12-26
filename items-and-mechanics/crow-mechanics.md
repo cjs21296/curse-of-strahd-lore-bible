@@ -10,6 +10,9 @@ Crow is an eldritch chicken that haunts/follows Hiro as a strange, unattuned fam
 - At each 10-soul milestone, Crow permanently increases one base ability score. The 10-soul milestone has been reached; the next milestone is 20 souls (4 more souls from the current count). Roll 1d6 to determine which ability score increases.
 - The mapping from d6 result to ability score is not documented. Ask the DM before applying future increases; do not invent a mapping or retroactively guess past increases.
 
+## 2026-12-18 encounter note
+- Crow was present when Hiro's *Spirit Guardians* destroyed eight buried undead in the Wachter cellar. The DM ruled they were pure undead with no souls, so Crow could not consume any. The confirmed count remained 16 after this encounter.
+
 ## Hidden zero-HP trigger
 **DM-only / not yet triggered:** When Hiro reaches 0 HP, Crow transforms into a Vrock and attacks nearby creatures. Target priority is enemies first, allies second, and innocents third. The party has not witnessed this. Preserve the surprise unless the DM chooses to foreshadow it.
 
