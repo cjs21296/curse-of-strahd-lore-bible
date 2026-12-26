@@ -16,7 +16,7 @@ The party must decide how to bring these requirements together. The DM has delib
 ## Confirmed deadline — active countdown
 Father Oppen Heimer confirmed that the party has **28 days to complete the cure before the first turn**. If the cure is not completed before the first turn, the transformation becomes permanent.
 
-- **Current count: Day 4 of 28** as of the campaign snapshot on 2026-10-23.
+- **Day 5 of 28** at the start of the 2026-12-18 session. The party completed a long rest and woke the following morning; the current travel morning is **Day 6 of 28**, assuming the normal overnight day progression.
 - This is a real, active countdown, not merely an unverified note.
 - Update the current day in `CAMPAIGN_STATE.md` after each in-game day or any time the DM clarifies the timeline.
 - This deadline was confirmed by Father Oppen Heimer; it supersedes older notes that called the deadline unverified.
