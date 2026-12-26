@@ -10,7 +10,7 @@
 - Recovered food and supplies were delivered to the Vallaki church cellar for community relief.
 - Father Lucien estimates the delivered food will cover approximately **two weeks at two meals per day**.
 - Yoruba's acorn ritual has **one day remaining** at the last reported point.
-- Hiro plans to cast *Create Food and Water* during a Morninglord sermon near noon; this is a plan, not a confirmed casting.
+- Hiro cast *Create Food and Water* at the church during the 2026-12-18 session, creating 45 lb of food and 30 gallons of water, and preached to the hungry.
 
 ## Recent bandit aftermath
 - **Dead:** Billy Mays, Magic Bullet, George Foreman, Slap Chop.
@@ -60,7 +60,7 @@
 - The party may report the cult chamber and documents to Vallaki authorities; no report is confirmed.
 1. Check whether Yoruba's ritual has completed; one day remained at the last report.
 2. Continue the party's Vallaki relief and leadership decisions.
-3. Hiro may cast *Create Food and Water* during the planned Morninglord sermon; do not treat it as cast until confirmed.
+3. Hiro has now cast *Create Food and Water* at the church and preached to the hungry (2026-12-18).
 4. Katie's whereabouts remain unknown.
 5. The party may use the bandit ledger to identify victims or return stolen property.
 
@@ -77,7 +77,7 @@
 
 ## DM clarification addendum (2026-10-23)
 - Current party position is now Vallaki after the bandit aftermath, Miranda visit, supply delivery, and burgomaster meeting.
-- Lycanthropy cure has three requirements: an Alpha's blood essence given freely; a purified heart of a great tree; and a solemn prayer from a true priest. The party decides how to combine them. Father Oppen Heimer confirmed the active 28-day countdown: cure must be completed before the first turn or the transformation becomes permanent. The count was Day 4 of 28 as of 2026-10-23.
+- Lycanthropy cure has three requirements: an Alpha's blood essence given freely; a purified heart of a great tree; and a solemn prayer from a true priest. The party decides how to combine them. Father Oppen Heimer confirmed the active 28-day countdown: cure must be completed before the first turn or the transformation becomes permanent. The count was Day 4 of 28 as of 2026-10-23; it was Day 5 at the start of the 2026-12-18 session and Day 6 on the following morning.
 - Yoruba has one acorn ritual, not two. One day remained. His goal is a retirement orchard from seeds of the purified tree; no dark twist is established.
 - The Tome of Strahd has been acquired but not read/studied as far as the DM knows. The party knows Rictavio is a false name, but does not know he is Rudolph van Richten.
 - The Baron is alive but emotionally despondent. Izek's whereabouts and well-being are unknown; he is being left out of the story for now. A possible Castle Ravenloft death is planning only.
