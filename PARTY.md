@@ -20,7 +20,7 @@ All five characters are level 5.
 ## Known equipment and companions (incomplete)
 - Naga's celestial warhorse is named **Fezzik**, after Fezzik, the character portrayed by Andre the Giant in *The Princess Bride*. Naga chose the name because of the horse's massive size; “Super Majestic Andre the Giant” is a humorous aside, not a separate identity.
 - Confirmed Fezzik details: he has a healing spell and can heal as a bonus action; if Naga drops to 0 HP, Fezzik stands over her body and protects her; he has a telepathic bond with Naga and Intelligence 6. Fezzik is a magical construct of sorts; at 0 HP, he disappears similarly to a familiar and Naga can resummon him. There is no health-redirection mechanic. Do not invent spell details, healing amounts, range, duration, or other statistics.
-- Naga: George Foreman's cast-iron shield; current ruling is +3 AC, once-per-day shield bash for 1d6 fire damage, and food cooked on it is perfect, non-stick, and self-cleaning. This supersedes the original +1 loot note.
+- Naga: George Foreman's cast-iron shield; current ruling is +3 AC, shield bash adds 1d6 fire damage once per short rest (updated 2026-12-18; possible proficiency-bonus uses per long rest was discussed but not finalized), and food cooked on it is perfect, non-stick, and self-cleaning. This supersedes the original +1 loot note.
 - Jarbes: pitch-black femur believed connected to Khazan, plus the special blank spellbook.
 - Hiro: the cleric uses a holy-symbol censer as his weapon (exact item name/mechanics beyond this description not yet documented).
 - Nyxthryn: Kensei monk; carries a quarterstaff and often fights unarmed.
@@ -29,14 +29,14 @@ All five characters are level 5.
 
 ## Current group state
 - Party level: 5.
-- Current location: Vallaki, after the bandit aftermath and supply delivery.
+- Current location: Vallaki, at the inn on the morning after the 2026-12-18 session. The party intends to depart south toward Yester Hill, but departure is not yet confirmed.
 - Miranda Rites was paid 10 gp and her cart was returned.
 - Recovered food and supplies were delivered to the Vallaki church cellar; Father Lucien estimates about two weeks at two meals per day.
 - Wachter estate transfer paperwork is complete. Father Lucien is proxy, and the party has official access to the guarded warehouse holding the assets.
 - Recent objective: hunting bandits who attacked Miranda Rites' livelihood; Magic Bullet is dead, and Mr. Clean and Set It and Forget It are the confirmed escapees.
-- Yoruba's acorn ritual had one day remaining at the last report.
+- Yoruba's acorn ritual had one day remaining at the last confirmed check; the party did not revisit it on 2026-12-18.
 - Katie, Fiona's daughter, is unaccounted for.
-- Hiro's *Create Food and Water* sermon casting is planned, not confirmed.
+- Hiro cast *Create Food and Water* at the church on 2026-12-18, creating 45 lb of food and 30 gallons of water, and preached to the hungry.
 
 ## Known character arcs
 ### Hiro — Light / corruption
@@ -62,7 +62,17 @@ All five characters are level 5.
 - Party was told the lycanthropy cure requires an Alpha's blood essence given freely, a purified heart of a great tree, and a solemn prayer from a true priest. Father Oppen Heimer confirmed the cure must be completed before the first turn or the transformation becomes permanent. The active countdown is Day 4 of 28 as last confirmed on 2026-10-23.
 - Party has a deal with Yoruba involving fruit of the tree.
 - Party said Miranda should be reimbursed as Vallaki recovers.
-- Unresolved: Rictavio, Yoruba's ritual completion, Father Oppen Heimer, and escaped bandit leaders.
+- Lycanthropy countdown: Day 5 of 28 at the start of the 2026-12-18 session; Day 6 of 28 on the following morning after the long rest.
+- Unresolved: Rictavio, Yoruba's ritual completion, Stella Wachter, the hidden cult chamber, Father Oppen Heimer, and escaped bandit leaders.
+
+## Items found in the Wachter estate (2026-12-18; ownership/attunement partly unverified)
+- **Amulet of the Watchful Knight:** while conscious, wearer cannot be surprised; advantage on initiative rolls; requires attunement. Confirm wearer.
+- **Subtly glowing earrings:** matched set; advantage on Charisma-based rolls a number of times equal to proficiency bonus per long rest. Confirm wearer and whether attunement is required.
+- **Resonant necklace:** magical resonance felt by finder; no confirmed mechanical effect. The “Necklace of Wall Walking” name was a joke and not a finalized ability or curse.
+- **Grimoire of Forgotten Whispers:** found by Jarbes; human-skin tome written in Abyssal, contains *False Life*, *Ray of Sickness*, and *Gentle Repose*; once per long rest casts *False Life* at 2nd level without a spell slot.
+- Six green/uncommon healing potions (4d4+4 each) and one blue/rare healing potion (8d4+8) were found; verify remaining counts.
+- One diamond was found; its value is disputed between 300 gp and 500 gp in the transcript.
+- Party funds were estimated at approximately 1,500 gp after the warehouse finds; reconcile the party inventory for exact totals.
 
 ## Notable items
 - Mortar is a brick upgraded to +1 to hit and +1 damage as an improvised ranged weapon.
