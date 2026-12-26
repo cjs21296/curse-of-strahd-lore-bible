@@ -53,7 +53,7 @@ Keep links to original Granola recordings even when summaries change. Use the re
 - **2026-12-18, around 7:30 PM:** Fiona's daughter is corrected to Stella; restraints/manacles are found in her room.
 - **2026-12-18, around 7:47–8:14 PM:** Party discovers cellar undead, rotating-wall cult chamber, and Jarbes's vision as Majesto.
 - **2026-12-18, around 8:24 PM:** Hiro casts *Create Food and Water* at the church and feeds the hungry.
-- **2026-12-18, around 8:28 AM (next morning in-game):** Party completes long rest and receives breakfast; the transcript ends before departure for Yester Hill.
+- **2026-12-18, around 8:28 PM (transcript clock; the scene is the following in-game morning):** Party completes long rest and receives breakfast; the transcript ends before departure for Yester Hill.
 
 These are approximate transcript clock markers, not exact seconds:
 - **2026-10-16, around 6:53 PM:** Billy Mays dies after the "Wait, there's no refunds" line.
