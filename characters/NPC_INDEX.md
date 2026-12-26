@@ -21,6 +21,7 @@ Status reflects latest available context; transcript verification remains pendin
 | George Foreman | Dead | Bandit leader; shield remains with Tanya | [Bandits](bandits.md) |
 | Slap Chop | Dead | Bandit leader; dual-scimitar monk | [Bandits](bandits.md) |
 | Fiona Wachter | Dead | Killed by party during Vallaki arc | [Vallaki NPCs](vallaki-npcs.md) |
+| Stella Wachter | Missing; whereabouts unknown | Fiona's daughter; party found restraints/manacles in her room on 2026-12-18 | [Vallaki NPCs](vallaki-npcs.md) |
 | Baron Vallakovich | Alive; emotionally despondent | Met party on 2026-10-23; signed estate paperwork | [Vallaki NPCs](vallaki-npcs.md) |
 | Izek Strazni | Status needs confirmation | DM-only truth: Ireena's brother | [Vallaki NPCs](vallaki-npcs.md) |
 | Crow | Active; eldritch chicken | Can swallow souls; mechanics incomplete | [Crow](crow.md) |
