@@ -40,14 +40,14 @@
 - Food and recovered supplies were delivered to the Vallaki church cellar. Father Lucien estimates the food will cover two weeks at two meals per day.
 - Yoruba's acorn ritual had one day remaining. The party expects to return after it completes.
 - The party completed the Wachter estate paperwork and transfer, appointed Father Lucien as proxy, and received official access to the guarded warehouse holding the estate assets.
-- Katie, Fiona's daughter, remains unaccounted for; the party discussed rescinding her death certificate.
+- Stella, Fiona's daughter (called Katie in earlier notes), remains unaccounted for; the party discussed rescinding her death certificate.
 - The party left the noose and jack-in-the-box for the burgomaster; the prank was completed.
 - Milavoy had already sent a letter to Khazan's Tower after not hearing back from the burgomaster. It is waiting there for the party's next visit; the contents are unknown.
 - Crow wore a crocheted bow tie with a magical cleaning effect and laid an egg. No additional mechanics were established by these events.
 - Naga's celestial warhorse is named Fezzik. Confirmed details are recorded in [Party Reference](PARTY.md).
 - Jarbes's known spells include *Fireball*, *Haste*, *Counterspell*, *Fly*, and *Speak with Dead*. *Fly* and *Speak with Dead* are confirmed as the two pages unlocked by the spellbook's Apprentice restriction.
 - Noctyra used *Hypnotic Pattern* for the first time, affecting five gate guards to avoid a fee.
-- Hiro plans to cast *Create Food and Water* during a Morninglord sermon near noon; the casting remains planned, not confirmed.
+- At the end of the 2026-10-23 session, Hiro planned to cast *Create Food and Water* during a Morninglord sermon near noon. He carried out the casting at the church on 2026-12-18.
 - **Bandit name clarification:** Magic Bullet is dead, as established in the October 16 record. The October 23 summary's “Magic Mullet” wording was a misstatement about the escapee, not a change to Magic Bullet's status. Mr. Clean and Set It and Forget It remain the confirmed escapees.
 
 ## Latest recorded session — Wachter estate search and hidden cult chamber (2026-12-18)
@@ -68,7 +68,7 @@
 ## Current position and next steps
 - Current party location: Vallaki, at the inn on the morning after the December 18 session. The party intends to depart south for Yester Hill, but has not yet been recorded as leaving.
 - Yoruba's ritual had one day remaining at the last confirmed point; verify completion before treating it as done.
-- The party may continue civic relief, consider Hiro's planned sermon, investigate Katie's whereabouts, and use the bandit ledger to identify victims. These are options/plans, not completed actions.
+- The party may continue civic relief, investigate Stella's whereabouts, and use the bandit ledger to identify victims. These remain open options.
 
 ## Important boundaries
 - The Tome of Strahd has been acquired but has not been read or studied as far as the DM knows.
