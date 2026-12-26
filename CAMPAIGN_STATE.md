@@ -27,7 +27,7 @@
 - Guards have largely abandoned posts; residents are hungry and fearful.
 - Food and recovered supplies have been delivered to the church cellar. Father Lucien estimates the food will last about two weeks at two meals per day.
 - The party completed all paperwork and transfer steps for the Wachter estate. Father Lucien was appointed proxy, and the party has official access to the guarded warehouse holding the estate's assets.
-- Katie, Fiona's daughter, remains unaccounted for. The party discussed rescinding her death certificate; she may still be alive somewhere in Vallaki.
+- Stella, Fiona's daughter (called Katie in earlier notes), remains unaccounted for. The party discussed rescinding her death certificate; she may still be alive somewhere in Vallaki.
 - Yoruba's **single acorn ritual** is the source of the expected crop-growth effect: roughly two years' harvest within the affected farmland over seven days, followed by about ten years of overburdened/unproductive land. One day remained at the latest report; do not treat the crop effect as a separate completed ritual.
 
 ## December 18 session additions
@@ -61,7 +61,7 @@
 1. Check whether Yoruba's ritual has completed; one day remained at the last report.
 2. Continue the party's Vallaki relief and leadership decisions.
 3. Hiro has now cast *Create Food and Water* at the church and preached to the hungry (2026-12-18).
-4. Katie's whereabouts remain unknown.
+4. Stella's whereabouts remain unknown.
 5. The party may use the bandit ledger to identify victims or return stolen property.
 
 ## Evidence gaps
