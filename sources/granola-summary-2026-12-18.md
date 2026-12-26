@@ -97,7 +97,7 @@
 The generated summary contains several statements that should not be promoted into canon without checking the full transcript or later DM clarification:
 
 - **Party level:** The summary says level 4, but the detailed transcript-based campaign record establishes level 5 at the end of the October 16 session and still level 5 on December 18.
-- **Necklace:** “Functions as Wall Walking” is not a confirmed mechanic. The detailed record treats it as resonant/unidentified, with no established effect or curse.
+- **Necklace:** The generated summary's Wall Walking description is correct. The DM later clarified that this is a real magical effect, created as an in-world explanation for Noctyra's dhampir wall-climbing racial feature. It is not an additional separate movement benefit on top of that feature; the earlier curse remark was a joke, not an established curse.
 - **Library location:** The detailed transcript-based record locates the rotating-wall cult chamber from the cellar and notes a second hidden stair access from the upstairs coat closet; it does not establish a separate hidden library room behind the wine cabinet as a distinct discovered room.
 - **Undead:** The detailed record describes eight buried undead, not necessarily skeletons; the DM ruled they had no souls, so Crow gained no souls from them.
 - **Chest contents:** The deeds were notarized deeds, not scrolls; the *Devil We Know* manuscript was found in the chest, but the detailed record does not establish that it was handed to the burgomaster.
