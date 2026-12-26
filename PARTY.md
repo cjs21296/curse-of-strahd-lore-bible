@@ -35,7 +35,7 @@ All five characters are level 5.
 - Wachter estate transfer paperwork is complete. Father Lucien is proxy, and the party has official access to the guarded warehouse holding the assets.
 - Recent objective: hunting bandits who attacked Miranda Rites' livelihood; Magic Bullet is dead, and Mr. Clean and Set It and Forget It are the confirmed escapees.
 - Yoruba's acorn ritual had one day remaining at the last confirmed check; the party did not revisit it on 2026-12-18.
-- Katie, Fiona's daughter, is unaccounted for.
+- Stella, Fiona's daughter (called Katie in earlier notes), is unaccounted for.
 - Hiro cast *Create Food and Water* at the church on 2026-12-18, creating 45 lb of food and 30 gallons of water, and preached to the hungry.
 
 ## Known character arcs
