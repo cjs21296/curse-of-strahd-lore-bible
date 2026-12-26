@@ -64,10 +64,11 @@
 - The DM clarified this applies to Charisma-based rolls, including checks and saves. It does not double the Charisma score.
 - Owner and attunement requirement need character-sheet confirmation.
 
-### Resonant necklace
-- A necklace in the jewelry cabinet gave its finder a feeling of magical resonance.
-- The DM joked about calling it the “Necklace of Wall Walking,” but no distinct mechanical effect was established. The finder already has a wall-climbing ability.
-- The DM also joked about a future curse, but no curse or trigger was applied. Do not treat this as a confirmed cursed item or functioning Spider Climb item.
+### Necklace of Wall Walking
+- **Confirmed by DM clarification after the 2026-12-18 session.**
+- The necklace's wall-walking effect is real. It provides an in-world magical explanation for Noctyra, the dhampir bard, using her dhampir racial wall-climbing feature, including her joking explanation that “it's a spell.”
+- Its intended role is to support/justify the existing racial feature, not to grant an additional separate movement benefit on top of it.
+- The earlier suggestion of a future curse was a joke; no curse or trigger is established.
 
 ### Grimoire of Forgotten Whispers
 - **Found by:** Jarbes.
