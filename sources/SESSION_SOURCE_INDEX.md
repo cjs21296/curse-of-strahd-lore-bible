@@ -5,11 +5,13 @@ Keep links to original Granola recordings even when summaries change. Use the re
 ## Session recordings
 
 ### 1. Wachter estate search and hidden cult chamber
-- **Recording date:** 2026-12-18, transcript begins around 6:14 PM (embedded clock markers are approximate).
+- **Recording date:** 2026-12-18, calendar event 6:00–10:00 PM CST; recording created at 6:14 PM (embedded transcript clock markers are approximate).
+- **Granola source:** [D&D — December 18, 2026](https://notes.granola.ai/d/not_0jx1ehclbsvmck?utm_source=mcp)
+- **Granola-generated summary:** [Archived summary and reconciliation notes](granola-summary-2026-12-18.md)
 - **Full transcript:** [12-18-full-transcript.txt](../transcripts/12-18-full-transcript.txt)
 - **Session record:** [Wachter estate search and hidden cult chamber](../sessions/session-2026-12-18-wachter-estate-and-cult-chamber.md)
 - **Main topics:** Wachter warehouse loot; new magic items; Grimoire of Forgotten Whispers; Stella's room and restraints; hidden cellar/cult chamber; eight undead; Jarbes's vision as Majesto; Vasili von Holtz letter; church food relief; long rest; intended departure for Yester Hill.
-- **Status:** Full user-supplied transcript archived and reviewed. Some item ownership/value details remain unresolved.
+- **Status:** Full user-supplied transcript archived and reviewed; Granola AI summary preserved separately with discrepancies flagged. Some item ownership/value details remain unresolved.
 
 
 ### 2. Burgomeister meeting recap
