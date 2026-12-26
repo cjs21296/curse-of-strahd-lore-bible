@@ -52,10 +52,11 @@ The party presented its paperwork and was admitted to the guarded warehouse. The
 - The DM clarified this applies to Charisma-based rolls, including checks and saves; it is not a doubling of the Charisma score.
 - Exact owner/attunement requirement was not clearly stated in the transcript; verify before applying any attunement limit.
 
-### Resonant necklace
-- A necklace in the jewelry cabinet gave its finder a feeling of magical resonance.
-- The DM joked about calling it the “Necklace of Wall Walking,” but explicitly described that as giving the wearer an excuse for an ability they already possess. No distinct mechanical effect was established in the transcript.
-- The DM also joked about a future curse, but no curse or trigger was applied. Treat the necklace as **unidentified/resonant and mechanically unresolved**, not as a confirmed cursed item or a functioning Spider Climb item.
+### Necklace of Wall Walking
+- The necklace's wall-walking effect is **confirmed by later DM clarification**.
+- The DM made it a real magical item to provide an in-world explanation for Noctyra, the dhampir bard, using her dhampir wall-climbing racial feature. It gives her a plausible answer to questions about how she climbs walls (“it's a spell”).
+- The intent was to support/justify her existing racial wall-climbing feature, rather than establish a separate additional movement feature on top of it.
+- The earlier curse remark was a joke; no curse or trigger is established.
 
 ### George Foreman's cast-iron shield — recharge clarification
 - The DM corrected the shield bash's recharge from the earlier once-per-day wording to **once per short rest**, described as the current ruling and approximately once per fight.
