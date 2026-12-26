@@ -1,6 +1,6 @@
 # Campaign Timeline
 
-**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Four Granola recordings are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, 2026-10-16, and 2026-10-23. The summaries help anchor the chronology. Some event timestamps have now been checked against embedded transcript clock markers, but most event-level timestamps remain approximate or unaudited.
+**Chronology policy:** The DM confirms that every session since recording began was recorded; there were no unrecorded sessions during that period. Use each Granola recording's own timestamp as the session date. Five session transcripts are indexed in [the session source index](sources/SESSION_SOURCE_INDEX.md), dated 2026-09-24, 2026-10-02, 2026-10-16, 2026-10-23, and 2026-12-18. The summaries help anchor the chronology. Some event timestamps have now been checked against embedded transcript clock markers, but most event-level timestamps remain approximate or unaudited.
 
 ## Campaign start and early Barovia
 - This was the DM's first-ever session. The campaign began with **Death House**, with small gag modifications such as ghosts or memories appearing whenever characters sat in chairs.
@@ -50,9 +50,24 @@
 - Hiro plans to cast *Create Food and Water* during a Morninglord sermon near noon; the casting remains planned, not confirmed.
 - **Bandit name clarification:** Magic Bullet is dead, as established in the October 16 record. The October 23 summary's “Magic Mullet” wording was a misstatement about the escapee, not a change to Magic Bullet's status. Mr. Clean and Set It and Forget It remain the confirmed escapees.
 
+## Latest recorded session — Wachter estate search and hidden cult chamber (2026-12-18)
+- See [the dated session record](sessions/session-2026-12-18-wachter-estate-and-cult-chamber.md) and [archived full transcript](transcripts/12-18-full-transcript.txt).
+- The party searched the Wachter warehouse and found approximately 1,500 gp in combined party funds, six uncommon/green healing potions, one rare/blue healing potion, one diamond of disputed value (300 vs 500 gp), general supplies/kits, and jewelry.
+- Noctyra found or received the Amulet of the Watchful Knight (cannot be surprised while conscious; advantage on initiative; attunement required), subtly glowing earrings (advantage on Charisma-based rolls a number of times equal to proficiency bonus per long rest), and a resonant necklace whose mechanics remain unconfirmed. Confirm item ownership/attunement on character sheets.
+- Jarbes found the *Grimoire of Forgotten Whispers*, made of human skin and written in Abyssal. It contains *False Life*, *Ray of Sickness*, and *Gentle Repose*; once per long rest it allows *False Life* at 2nd level without a spell slot.
+- The party searched Stella Wachter's room and found leather restraints/manacles beneath the mattress and a quilt marked K.W. Stella remains missing; there was no obvious alternate exit or sign of struggle.
+- The party uncovered a rotating-wall cult chamber beneath Wachterhaus. Eight buried undead were destroyed by Hiro's *Spirit Guardians*; Crow could not consume their souls because the DM ruled they were pure undead. Jarbes sat in the southern chair and experienced a past vision as Majesto, seeing four unidentified cultists awaiting a master before Fiona entered.
+- A hidden chest contained five deeds from Strahd to the Wachter family (nearly four centuries old), Fiona's *The Devil We Know* manifesto, a forged *Grimoire of the Four Quarters*, a generational smoking pipe, coin, and a letter from Lord Vasili von Holtz to Lady Lovina Wachter.
+- Hiro cast *Create Food and Water* at the church, creating 45 lb of food and 30 gallons of water, and preached to the hungry. The party gained some public goodwill, though Vallaki residents remain cautious.
+- The party rested at the inn. Noctyra performed for a small crowd, received 5 gp from the innkeeper, and had her 10 gp room charge refunded. The innkeeper provided a modest breakfast the following morning.
+- The George Foreman shield's fire-damage shield bash is now once per short rest as the current ruling; proficiency-bonus uses per long rest was discussed but not finalized.
+- The party was still in Vallaki at the inn on the following morning. They intended to leave for Yester Hill that day, but the transcript ends before departure.
+- Lycanthropy countdown: Day 5 of 28 at the start of the session; Day 6 of 28 on the morning after the long rest.
+- Yoruba's acorn ritual had one day remaining at the last confirmed check and was not revisited; completion remains unverified.
+
 ## Current position and next steps
-- Current party location: Vallaki.
-- Yoruba's ritual is expected to complete after one more day from the last reported point, assuming no new events alter the timeline.
+- Current party location: Vallaki, at the inn on the morning after the December 18 session. The party intends to depart south for Yester Hill, but has not yet been recorded as leaving.
+- Yoruba's ritual had one day remaining at the last confirmed point; verify completion before treating it as done.
 - The party may continue civic relief, consider Hiro's planned sermon, investigate Katie's whereabouts, and use the bandit ledger to identify victims. These are options/plans, not completed actions.
 
 ## Important boundaries
